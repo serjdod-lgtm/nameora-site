@@ -1,0 +1,47 @@
+{
+  "status": "provisional",
+  "catalogues": {
+    "french": [
+      {"nameId": "alice", "status": "confirmed", "meaning": "Noble", "etymology": "An Old French name ultimately derived from the Germanic element adal, meaning noble.", "sources": ["https://www.behindthename.com/name/alice", "https://www.behindthename.com/name/adelaide"]},
+      {"nameId": "nadia", "status": "in_review", "meaning": "Hope", "etymology": "A form of the Slavic name Nadezhda, associated with hope.", "sources": ["https://www.behindthename.com/name/nadia-1", "https://www.behindthename.com/name/nadezhda"]},
+      {"nameId": "louis", "status": "confirmed", "meaning": "Famous battle", "etymology": "From a Germanic name formed from elements meaning famous and battle.", "sources": ["https://www.behindthename.com/name/louis", "https://www.behindthename.com/name/ludwig", "https://www.prenomeo.com/classement-prenom/france/1900/garcon"]},
+      {"nameId": "quentin", "status": "confirmed", "meaning": "Fifth", "etymology": "From Latin Quintinus, a diminutive derived from Quintus, meaning fifth.", "sources": ["https://www.behindthename.com/name/quentin", "https://dmnes.org/2020/1/name/Quentin"]}
+    ],
+    "english": [
+      {"nameId": "emma", "status": "confirmed", "meaning": "Whole; great", "etymology": "From the Germanic element irmin, meaning whole or great.", "sources": ["https://www.behindthename.com/name/emma"]},
+      {"nameId": "grace", "status": "confirmed", "meaning": "Grace", "etymology": "From the English word grace, ultimately from Latin gratia.", "sources": ["https://www.behindthename.com/name/grace"]},
+      {"nameId": "william", "status": "confirmed", "meaning": "Will; helmet", "etymology": "From Germanic elements meaning will or desire and helmet or protection.", "sources": ["https://www.behindthename.com/name/william"]},
+      {"nameId": "henry", "status": "confirmed", "meaning": "Home ruler", "etymology": "From Germanic elements meaning home and ruler.", "sources": ["https://www.behindthename.com/name/henry"]}
+    ],
+    "german": [
+      {"nameId": "johanna", "status": "confirmed", "meaning": "God is gracious", "etymology": "A feminine form related to John, ultimately from Hebrew.", "sources": ["https://www.behindthename.com/name/johanna", "https://www.behindthename.com/name/john", "https://dat-portal.lvr.de/namen/vornamen/johanna"]},
+      {"nameId": "frieda", "status": "confirmed", "meaning": "Peace", "etymology": "A short form of Germanic names containing the element frid, meaning peace.", "sources": ["https://www.behindthename.com/name/frieda", "https://www.behindthename.com/name/frida-1", "https://www.beliebte-vornamen.de/3747-1900er-jahre.htm"]},
+      {"nameId": "emil", "status": "confirmed", "meaning": "Rival", "etymology": "From the Roman family name Aemilius, related to Latin aemulus, rival.", "sources": ["https://www.behindthename.com/name/emil", "https://www.beliebte-vornamen.de/jahrgang/j1900"]},
+      {"nameId": "anton", "status": "confirmed", "meaning": null, "etymology": "From the Roman family name Antonius, whose ultimate meaning is uncertain.", "sources": ["https://www.behindthename.com/name/anton", "https://www.behindthename.com/name/anthony", "https://www.beliebte-vornamen.de/4432-anton.htm"]}
+    ],
+    "italian": [
+      {"nameId": "chiara", "status": "confirmed", "meaning": "Clear; bright", "etymology": "From the Latin name Clara, based on clarus, meaning clear or bright.", "sources": ["https://www.behindthename.com/name/chiara", "https://www.behindthename.com/name/clara", "https://www.s-gabriel.org/names/arval/catasto/"]},
+      {"nameId": "bianca", "status": "confirmed", "meaning": "White", "etymology": "An Italian name derived from a word meaning white, ultimately of Germanic origin.", "sources": ["https://www.behindthename.com/name/bianca", "https://www.behindthename.com/name/blanche", "https://www.treccani.it/magazine/lingua_italiana/articoli/parole/nomina.html"]},
+      {"nameId": "leonardo", "status": "confirmed", "meaning": "Brave lion", "etymology": "From a Germanic name combining elements for lion and brave or hardy.", "sources": ["https://www.behindthename.com/name/leonardo", "https://www.behindthename.com/name/leonard", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "francesco", "status": "confirmed", "meaning": "Frenchman", "etymology": "From the Late Latin name Franciscus, meaning Frenchman.", "sources": ["https://www.behindthename.com/name/francesco", "https://www.behindthename.com/name/francis", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "lorenzo", "status": "confirmed", "meaning": "From Laurentum", "etymology": "From Latin Laurentius, meaning from Laurentum, an ancient Italian city.", "sources": ["https://www.behindthename.com/name/lorenzo", "https://www.behindthename.com/name/laurence-1", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "tommaso", "status": "confirmed", "meaning": "Twin", "etymology": "From the Aramaic name Te'oma, meaning twin.", "sources": ["https://www.behindthename.com/name/tommaso", "https://www.behindthename.com/name/thomas", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "riccardo", "status": "confirmed", "meaning": "Brave ruler", "etymology": "From Germanic elements meaning ruler and brave or hardy.", "sources": ["https://www.behindthename.com/name/riccardo", "https://www.behindthename.com/name/richard", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "simone", "status": "confirmed", "meaning": "Hearing; listening", "etymology": "An Italian form of Simon, from the Hebrew name Shim'on meaning hearing or listening.", "sources": ["https://www.behindthename.com/name/simone-2", "https://www.behindthename.com/name/simon-1", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]},
+      {"nameId": "alessandro", "status": "confirmed", "meaning": "Defending men", "etymology": "From Alexander, a Greek name formed from elements meaning to defend and man.", "sources": ["https://www.behindthename.com/name/alessandro", "https://www.behindthename.com/name/alexander", "https://www.ellipsis.cx/~liana/names/italian/femmasc.html"]}
+    ],
+    "spanish": [
+      {"nameId": "lucia", "status": "confirmed", "displayName": "Lucía", "meaning": "Light", "etymology": "From Lucia, a feminine form of the Roman name Lucius, derived from Latin lux, light.", "sources": ["https://www.behindthename.com/name/luci10a", "https://www.behindthename.com/name/lucia", "https://www.behindthename.com/name/lucius", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/fem-given-freq.html"]},
+      {"nameId": "santiago", "status": "confirmed", "meaning": "Saint James", "etymology": "From Spanish santo, saint, combined with Yago, a form of James.", "sources": ["https://www.behindthename.com/name/santiago", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]},
+      {"nameId": "diego", "status": "confirmed", "meaning": null, "etymology": "The origin is uncertain; several derivations have been proposed.", "sources": ["https://www.behindthename.com/name/diego", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]},
+      {"nameId": "miguel", "status": "confirmed", "meaning": "Who is like God?", "etymology": "From Michael, a Hebrew name traditionally interpreted as a question.", "sources": ["https://www.behindthename.com/name/miguel", "https://www.behindthename.com/name/michael", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]},
+      {"nameId": "marcos", "status": "confirmed", "meaning": null, "etymology": "From Latin Marcus, probably derived from the name of the Roman god Mars.", "sources": ["https://www.behindthename.com/name/marcos", "https://www.behindthename.com/name/marcus", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]},
+      {"nameId": "manuel", "status": "confirmed", "meaning": "God is with us", "etymology": "From Emmanuel, a Hebrew name meaning God is with us.", "sources": ["https://www.behindthename.com/name/manuel", "https://www.behindthename.com/name/emmanuel", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]},
+      {"nameId": "gonzalo", "status": "confirmed", "meaning": null, "etymology": "From the medieval Gundisalvus, a Germanic name whose second element is uncertain.", "sources": ["https://www.behindthename.com/name/gonzalo", "https://www.cs.cmu.edu/~kvs/heraldry/spanish16/male-given-freq.html"]}
+    ],
+    "ukrainian": [
+      {"nameId": "hanna", "status": "confirmed", "displayName": "Ганна", "meaning": "Grace; favour", "etymology": "A form of Hannah, a Hebrew name meaning favour or grace.", "sources": ["https://www.behindthename.com/name/hanna-1", "https://www.behindthename.com/name/hannah", "https://esu.com.ua/article-43065"]},
+      {"nameId": "ivan", "status": "confirmed", "displayName": "Іван", "meaning": "God is gracious", "etymology": "From Old Church Slavic Ioannŭ, ultimately derived from a Hebrew name.", "sources": ["https://www.behindthename.com/name/ivan", "https://www.behindthename.com/name/john", "https://esu.com.ua/article-43065"]}
+    ]
+  }
+}

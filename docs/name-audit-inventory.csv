@@ -1,0 +1,801 @@
+﻿id,name,review_status,existing_origin_codes,missing_meaning,missing_description,missing_etymology,missing_pronunciation,missing_individual_source,traditional_usage_verified,variants_verified
+amelia,Amelia,requires_individual_review,german | english,False,True,False,False,True,not_assessed,not_assessed
+olivia,Olivia,requires_individual_review,latin | english,False,True,False,False,True,not_assessed,not_assessed
+emma,Emma,requires_individual_review,german | english,False,True,False,False,True,not_assessed,not_assessed
+charlotte,Charlotte,requires_individual_review,french | english,False,True,False,False,True,not_assessed,not_assessed
+sophia,Sophia,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+ava,Ava,requires_individual_review,german | english,False,False,True,False,True,not_assessed,not_assessed
+isabella,Isabella,requires_individual_review,hebrew | italian | english,False,True,False,False,True,not_assessed,not_assessed
+mia,Mia,requires_individual_review,italian | hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+harper,Harper,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+lily,Lily,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+grace,Grace,requires_individual_review,english | latin,False,True,False,False,True,not_assessed,not_assessed
+chloe,Chloé,requires_individual_review,greek | french | english,False,True,False,False,True,not_assessed,not_assessed
+zoe,Zoe,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+hazel,Hazel,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+violet,Violet,requires_individual_review,english | latin,False,True,True,False,True,not_assessed,not_assessed
+willow,Willow,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+ivy,Ivy,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+ruby,Ruby,requires_individual_review,english | latin,False,True,True,False,True,not_assessed,not_assessed
+scarlett,Scarlett,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+daisy,Daisy,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+poppy,Poppy,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+iris,Iris,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+rose,Rose,requires_individual_review,french | english | latin,False,True,False,False,True,not_assessed,not_assessed
+florence,Florence,requires_individual_review,latin | english,False,True,True,False,True,not_assessed,not_assessed
+alice,Alice,requires_individual_review,german | french | english,False,True,False,False,True,not_assessed,not_assessed
+clara,Clara,requires_individual_review,latin | german | spanish | italian | english,False,True,False,False,True,not_assessed,not_assessed
+nora,Nora,requires_individual_review,irish | latin | english,False,True,True,False,True,not_assessed,not_assessed
+isla,Isla,requires_individual_review,scottish | english,False,True,False,False,False,not_assessed,not_assessed
+aria,Aria,requires_individual_review,italian | english,False,True,True,False,True,not_assessed,not_assessed
+maya,Maya,requires_individual_review,greek | hebrew | indian,False,False,True,False,True,not_assessed,not_assessed
+aurora,Aurora,requires_individual_review,latin | italian | spanish,False,True,False,False,True,not_assessed,not_assessed
+freya,Freya,requires_individual_review,norse,False,True,False,False,True,not_assessed,not_assessed
+astrid,Astrid,requires_individual_review,norse | swedish,False,True,False,False,True,not_assessed,not_assessed
+sigrid,Sigrid,requires_individual_review,norse | swedish,False,True,True,False,True,not_assessed,not_assessed
+liv,Liv,requires_individual_review,norse,False,True,False,False,True,not_assessed,not_assessed
+linnea,Linnea,requires_individual_review,swedish,False,True,True,False,True,not_assessed,not_assessed
+esme,Esme,requires_individual_review,french | english,False,True,True,False,True,not_assessed,not_assessed
+cora,Cora,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+daphne,Daphne,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+penelope,Penelope,requires_individual_review,greek | english,False,False,True,False,True,not_assessed,not_assessed
+athena,Athena,requires_individual_review,greek,False,False,True,False,True,not_assessed,not_assessed
+thea,Thea,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+cleo,Cleo,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+calliope,Calliope,requires_individual_review,greek,False,True,False,False,True,not_assessed,not_assessed
+phoebe,Phoebe,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+selene,Selene,requires_individual_review,greek,False,True,False,False,True,not_assessed,not_assessed
+lyra,Lyra,requires_individual_review,greek,False,True,False,False,True,not_assessed,not_assessed
+ophelia,Ophelia,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+xenia,Xenia,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+thalia,Thalia,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+anastasia,Anastasia,requires_individual_review,greek | russian,False,True,True,False,True,not_assessed,not_assessed
+tatiana,Tatiana,requires_individual_review,russian,False,False,True,False,True,not_assessed,not_assessed
+natalia,Natalia,requires_individual_review,latin | russian | spanish | italian,False,True,True,False,True,not_assessed,not_assessed
+nadia,Nadia,requires_individual_review,slavic | russian | french,False,True,True,False,True,not_assessed,not_assessed
+vera,Vera,requires_individual_review,slavic | russian | latin,False,True,True,False,True,not_assessed,not_assessed
+greta,Greta,requires_individual_review,german | italian,False,True,True,False,True,not_assessed,not_assessed
+johanna,Johanna,requires_individual_review,german | hebrew,False,True,True,False,True,not_assessed,not_assessed
+hanna,Hanna,requires_individual_review,german | hebrew,False,True,False,False,True,not_assessed,not_assessed
+lena,Lena,requires_individual_review,german,False,True,False,False,False,not_assessed,not_assessed
+anja,Anja,requires_individual_review,german | russian,False,True,True,False,True,not_assessed,not_assessed
+lotte,Lotte,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+annika,Annika,requires_individual_review,german | swedish,False,True,True,False,True,not_assessed,not_assessed
+pia,Pia,requires_individual_review,german | italian | latin,False,True,True,False,True,not_assessed,not_assessed
+ida,Ida,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+frieda,Frieda,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+helene,Helene,requires_individual_review,german | greek,False,True,True,False,True,not_assessed,not_assessed
+hilda,Hilda,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+gertrud,Gertrud,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+irma,Irma,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+else,Else,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+elfriede,Elfriede,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+ute,Ute,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+gisela,Gisela,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+mathilda,Mathilda,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+adelheid,Adelheid,requires_individual_review,german,False,True,True,False,True,not_assessed,not_assessed
+elodie,Élodie,requires_individual_review,french,False,False,True,False,True,not_assessed,not_assessed
+margot,Margot,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+juliette,Juliette,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+colette,Colette,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+delphine,Delphine,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+manon,Manon,requires_individual_review,french,False,False,True,False,True,not_assessed,not_assessed
+ines,Inès,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+anais,Anaïs,requires_individual_review,french,False,False,True,False,True,not_assessed,not_assessed
+amandine,Amandine,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+celeste,Céleste,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+emilie,Émilie,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+gabrielle,Gabrielle,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+isabelle,Isabelle,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+noemie,Noémie,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+oceane,Océane,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+capucine,Capucine,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+maelle,Maëlle,requires_individual_review,breton | french,False,True,True,False,True,not_assessed,not_assessed
+solene,Solène,requires_individual_review,french,False,False,True,False,True,not_assessed,not_assessed
+violette,Violette,requires_individual_review,french,False,True,True,False,True,not_assessed,not_assessed
+adele,Adèle,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+lucia,Lucía,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+valentina,Valentina,requires_individual_review,spanish | italian | latin,False,True,True,False,True,not_assessed,not_assessed
+paula,Paula,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+daniela,Daniela,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+carmen,Carmen,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+alba,Alba,requires_individual_review,spanish | italian | latin,False,True,True,False,True,not_assessed,not_assessed
+elena,Elena,requires_individual_review,spanish | italian | greek,False,True,True,False,True,not_assessed,not_assessed
+marta,Marta,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+victoria,Victoria,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+alejandra,Alejandra,requires_individual_review,spanish | greek,False,True,True,False,True,not_assessed,not_assessed
+giulia,Giulia,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+chiara,Chiara,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+ginevra,Ginevra,requires_individual_review,italian | welsh,False,False,True,False,True,not_assessed,not_assessed
+beatrice,Beatrice,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+vittoria,Vittoria,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+francesca,Francesca,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+camilla,Camilla,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+arianna,Arianna,requires_individual_review,italian | greek,False,True,True,False,True,not_assessed,not_assessed
+gaia,Gaia,requires_individual_review,italian | greek,False,True,True,False,True,not_assessed,not_assessed
+bianca,Bianca,requires_individual_review,italian,False,True,True,False,True,not_assessed,not_assessed
+amina,Amina,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+yasmin,Yasmin,requires_individual_review,arabic | persian,False,True,True,False,True,not_assessed,not_assessed
+sakura,Sakura,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+leilani,Leilani,requires_individual_review,hawaiian,False,True,True,False,True,not_assessed,not_assessed
+nia,Nia,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+oliver,Oliver,requires_individual_review,english | french,False,False,False,False,True,not_assessed,not_assessed
+leo,Leo,requires_individual_review,latin | english,False,True,False,False,True,not_assessed,not_assessed
+luca,Luca,requires_individual_review,italian | latin,False,True,False,False,True,not_assessed,not_assessed
+theo,Theo,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+felix,Felix,requires_individual_review,latin | german | english,False,True,False,False,True,not_assessed,not_assessed
+elio,Elio,requires_individual_review,italian | greek,False,True,False,False,True,not_assessed,not_assessed
+liam,Liam,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+noah,Noah,requires_individual_review,hebrew | english,False,True,False,False,False,not_assessed,not_assessed
+james,James,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+henry,Henry,requires_individual_review,german | english,False,True,True,False,True,not_assessed,not_assessed
+theodore,Theodore,requires_individual_review,greek | english,False,True,True,False,True,not_assessed,not_assessed
+mateo,Mateo,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+elijah,Elijah,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+lucas,Lucas,requires_individual_review,latin | english,False,True,True,False,True,not_assessed,not_assessed
+william,William,requires_individual_review,german | english,False,True,True,False,True,not_assessed,not_assessed
+benjamin,Benjamin,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+alexander,Alexander,requires_individual_review,greek | english,False,True,False,False,True,not_assessed,not_assessed
+daniel,Daniel,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+samuel,Samuel,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+gabriel,Gabriel,requires_individual_review,hebrew | french | english,False,True,True,False,True,not_assessed,not_assessed
+joseph,Joseph,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+david,David,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+michael,Michael,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+ethan,Ethan,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+isaac,Isaac,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+owen,Owen,requires_individual_review,welsh | english,False,False,True,False,True,not_assessed,not_assessed
+jack,Jack,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+thomas,Thomas,requires_individual_review,arabic | greek | english,False,True,True,False,True,not_assessed,not_assessed
+arthur,Arthur,requires_individual_review,welsh | english,False,False,True,False,True,not_assessed,not_assessed
+oscar,Oscar,requires_individual_review,irish | norse | english,False,True,False,False,False,not_assessed,not_assessed
+emil,Emil,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+paul,Paul,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+elias,Elias,requires_individual_review,german | hebrew,False,True,True,False,True,not_assessed,not_assessed
+louis,Louis,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+finn,Finn,requires_individual_review,irish | german,False,True,True,False,True,not_assessed,not_assessed
+jonas,Jonas,requires_individual_review,german | hebrew,False,True,True,False,True,not_assessed,not_assessed
+ben,Ben,requires_individual_review,german | hebrew,False,True,True,False,True,not_assessed,not_assessed
+anton,Anton,requires_individual_review,german | latin,False,False,True,False,True,not_assessed,not_assessed
+max,Max,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+moritz,Moritz,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+julian,Julian,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+niklas,Niklas,requires_individual_review,german | greek,False,True,True,False,True,not_assessed,not_assessed
+lukas,Lukas,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+tim,Tim,requires_individual_review,german | greek,False,True,True,False,True,not_assessed,not_assessed
+erik,Erik,requires_individual_review,german | norse,False,True,True,False,True,not_assessed,not_assessed
+florian,Florian,requires_individual_review,german | latin,False,True,True,False,True,not_assessed,not_assessed
+fabian,Fabian,requires_individual_review,german | latin,False,True,False,False,False,not_assessed,not_assessed
+malte,Malte,requires_individual_review,german,False,False,True,False,True,not_assessed,not_assessed
+hanno,Hanno,requires_individual_review,german,False,False,True,False,True,not_assessed,not_assessed
+raphael,Raphaël,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+leon,Léon,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+hugo,Hugo,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+mael,Maël,requires_individual_review,breton | french,False,True,True,False,True,not_assessed,not_assessed
+adam,Adam,requires_individual_review,hebrew | french,False,True,True,False,True,not_assessed,not_assessed
+nathan,Nathan,requires_individual_review,hebrew | french,False,True,True,False,True,not_assessed,not_assessed
+etienne,Étienne,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+baptiste,Baptiste,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+adrien,Adrien,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+antoine,Antoine,requires_individual_review,french | latin,False,False,True,False,True,not_assessed,not_assessed
+bastien,Bastien,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+clement,Clément,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+cedric,Cédric,requires_individual_review,french | welsh,False,False,True,False,True,not_assessed,not_assessed
+damien,Damien,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+gaspard,Gaspard,requires_individual_review,french | persian,False,True,True,False,True,not_assessed,not_assessed
+guillaume,Guillaume,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+mathis,Mathis,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+quentin,Quentin,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+remi,Rémi,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+sebastien,Sébastien,requires_individual_review,french | greek,False,True,True,False,True,not_assessed,not_assessed
+valentin,Valentin,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+tristan,Tristan,requires_individual_review,french | welsh,False,False,True,False,True,not_assessed,not_assessed
+santiago,Santiago,requires_individual_review,spanish | hebrew,False,True,True,False,False,not_assessed,not_assessed
+alejandro,Alejandro,requires_individual_review,spanish | greek,False,True,True,False,True,not_assessed,not_assessed
+diego,Diego,requires_individual_review,spanish,False,False,True,False,True,not_assessed,not_assessed
+nicolas,Nicolás,requires_individual_review,spanish | greek,False,True,True,False,True,not_assessed,not_assessed
+pablo,Pablo,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+javier,Javier,requires_individual_review,spanish | basque,False,True,True,False,True,not_assessed,not_assessed
+andres,Andrés,requires_individual_review,spanish | greek,False,True,True,False,True,not_assessed,not_assessed
+carlos,Carlos,requires_individual_review,spanish | german,False,True,True,False,True,not_assessed,not_assessed
+miguel,Miguel,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+rafael,Rafael,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+marcos,Marcos,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+manuel,Manuel,requires_individual_review,spanish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+adrian,Adrián,requires_individual_review,spanish | latin,False,True,True,False,True,not_assessed,not_assessed
+sergio,Sergio,requires_individual_review,spanish | latin,False,False,True,False,True,not_assessed,not_assessed
+alvaro,Álvaro,requires_individual_review,spanish | german,False,True,True,False,True,not_assessed,not_assessed
+gonzalo,Gonzalo,requires_individual_review,spanish | german,False,False,True,False,True,not_assessed,not_assessed
+leonardo,Leonardo,requires_individual_review,italian | german,False,True,True,False,True,not_assessed,not_assessed
+francesco,Francesco,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+alessandro,Alessandro,requires_individual_review,italian | greek,False,True,True,False,True,not_assessed,not_assessed
+lorenzo,Lorenzo,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+mattia,Mattia,requires_individual_review,italian | hebrew,False,True,True,False,True,not_assessed,not_assessed
+tommaso,Tommaso,requires_individual_review,italian | arabic,False,True,True,False,True,not_assessed,not_assessed
+gabriele,Gabriele,requires_individual_review,italian | hebrew,False,True,True,False,True,not_assessed,not_assessed
+riccardo,Riccardo,requires_individual_review,italian | german,False,True,True,False,True,not_assessed,not_assessed
+edoardo,Edoardo,requires_individual_review,italian | german,False,True,True,False,True,not_assessed,not_assessed
+federico,Federico,requires_individual_review,italian | german,False,True,True,False,True,not_assessed,not_assessed
+simone,Simone,requires_individual_review,italian | hebrew,False,True,True,False,True,not_assessed,not_assessed
+dario,Dario,requires_individual_review,italian | persian,False,True,True,False,True,not_assessed,not_assessed
+davide,Davide,requires_individual_review,italian | hebrew,False,True,True,False,True,not_assessed,not_assessed
+marco,Marco,requires_individual_review,italian | latin,False,True,True,False,True,not_assessed,not_assessed
+giulio,Giulio,requires_individual_review,italian | latin,False,False,True,False,True,not_assessed,not_assessed
+aiden,Aiden,requires_individual_review,irish,False,True,True,False,True,not_assessed,not_assessed
+ronan,Ronan,requires_individual_review,irish,False,True,True,False,True,not_assessed,not_assessed
+eoin,Eoin,requires_individual_review,irish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+conor,Conor,requires_individual_review,irish,False,True,True,False,True,not_assessed,not_assessed
+sean,Seán,requires_individual_review,irish | hebrew,False,True,True,False,True,not_assessed,not_assessed
+oisin,Oisín,requires_individual_review,irish,False,True,True,False,True,not_assessed,not_assessed
+dylan,Dylan,requires_individual_review,welsh,False,True,True,False,True,not_assessed,not_assessed
+rhys,Rhys,requires_individual_review,welsh,False,True,True,False,True,not_assessed,not_assessed
+soren,Soren,requires_individual_review,danish,False,True,True,False,True,not_assessed,not_assessed
+magnus,Magnus,requires_individual_review,latin | norse,False,True,True,False,True,not_assessed,not_assessed
+bjorn,Bjorn,requires_individual_review,norse,False,True,True,False,True,not_assessed,not_assessed
+lars,Lars,requires_individual_review,swedish | latin,False,True,True,False,True,not_assessed,not_assessed
+anders,Anders,requires_individual_review,swedish | greek,False,True,True,False,True,not_assessed,not_assessed
+kofi,Kofi,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+jabari,Jabari,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+arun,Arun,requires_individual_review,indian,False,True,True,False,True,not_assessed,not_assessed
+ravi,Ravi,requires_individual_review,indian,False,True,True,False,True,not_assessed,not_assessed
+kenji,Kenji,requires_individual_review,japanese,False,False,True,False,True,not_assessed,not_assessed
+alex,Alex,requires_individual_review,greek | english,False,True,True,False,True,not_assessed,not_assessed
+andrea,Andrea,requires_individual_review,greek | italian | english,False,True,True,False,True,not_assessed,not_assessed
+ariel,Ariel,requires_individual_review,hebrew,False,True,True,False,True,not_assessed,not_assessed
+ari,Ari,requires_individual_review,hebrew | norse,False,True,True,False,True,not_assessed,not_assessed
+jordan,Jordan,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+taylor,Taylor,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+morgan,Morgan,requires_individual_review,welsh | english,False,True,True,False,True,not_assessed,not_assessed
+casey,Casey,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+riley,Riley,requires_individual_review,irish | english,False,True,False,False,False,not_assessed,not_assessed
+quinn,Quinn,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+rowan,Rowan,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+sage,Sage,requires_individual_review,english | latin,False,True,True,False,True,not_assessed,not_assessed
+avery,Avery,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+skyler,Skyler,requires_individual_review,dutch | english,False,True,True,False,True,not_assessed,not_assessed
+emery,Emery,requires_individual_review,german | english,False,True,True,False,True,not_assessed,not_assessed
+finley,Finley,requires_individual_review,scottish | english,False,True,True,False,True,not_assessed,not_assessed
+blair,Blair,requires_individual_review,scottish | english,False,True,True,False,True,not_assessed,not_assessed
+reese,Reese,requires_individual_review,welsh | english,False,True,True,False,True,not_assessed,not_assessed
+peyton,Peyton,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+dakota,Dakota,requires_individual_review,sioux | american,False,True,True,False,True,not_assessed,not_assessed
+river,River,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+robin,Robin,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+charlie,Charlie,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+jamie,Jamie,requires_individual_review,english | hebrew,False,True,True,False,True,not_assessed,not_assessed
+jules,Jules,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+jean,Jean,requires_individual_review,french | hebrew,False,True,True,False,True,not_assessed,not_assessed
+dominique,Dominique,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+camille,Camille,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+claude,Claude,requires_individual_review,french | latin,False,False,True,False,True,not_assessed,not_assessed
+noa,Noa,requires_individual_review,hebrew,False,True,True,False,True,not_assessed,not_assessed
+sacha,Sacha,requires_individual_review,french | slavic,False,True,True,False,True,not_assessed,not_assessed
+alix,Alix,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+lou,Lou,requires_individual_review,french | german,False,True,True,False,True,not_assessed,not_assessed
+eden,Eden,requires_individual_review,hebrew | english,False,True,True,False,True,not_assessed,not_assessed
+shiloh,Shiloh,requires_individual_review,hebrew,False,True,False,False,False,not_assessed,not_assessed
+remy,Remy,requires_individual_review,french | latin,False,True,True,False,True,not_assessed,not_assessed
+mika,Mika,requires_individual_review,japanese | slavic,False,False,True,False,True,not_assessed,not_assessed
+milan,Milan,requires_individual_review,slavic,False,True,True,False,True,not_assessed,not_assessed
+sasha,Sasha,requires_individual_review,slavic | russian,False,True,True,False,True,not_assessed,not_assessed
+nikita,Nikita,requires_individual_review,russian | greek,False,True,True,False,True,not_assessed,not_assessed
+kim,Kim,requires_individual_review,english,False,False,True,False,True,not_assessed,not_assessed
+nico,Nico,requires_individual_review,italian | german | greek,False,True,True,False,True,not_assessed,not_assessed
+niki,Niki,requires_individual_review,greek,False,True,True,False,True,not_assessed,not_assessed
+kiran,Kiran,requires_individual_review,indian,False,True,True,False,True,not_assessed,not_assessed
+noor,Noor,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+iman,Iman,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+jinan,Jinan,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+samar,Samar,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+aman,Aman,requires_individual_review,arabic,False,True,True,False,True,not_assessed,not_assessed
+amani,Amani,requires_individual_review,african | arabic,False,True,True,False,True,not_assessed,not_assessed
+zuri,Zuri,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+imani,Imani,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+azizi,Azizi,requires_individual_review,african,False,True,True,False,True,not_assessed,not_assessed
+kendi,Kendi,requires_individual_review,meru | african,False,True,True,False,True,not_assessed,not_assessed
+lerato,Lerato,requires_individual_review,sotho | african,False,True,True,False,True,not_assessed,not_assessed
+thandi,Thandi,requires_individual_review,zulu | african,False,True,True,False,True,not_assessed,not_assessed
+tendai,Tendai,requires_individual_review,shona | african,False,True,True,False,True,not_assessed,not_assessed
+tariro,Tariro,requires_individual_review,shona | african,False,True,True,False,True,not_assessed,not_assessed
+ayo,Ayo,requires_individual_review,yoruba | african,False,True,True,False,True,not_assessed,not_assessed
+haru,Haru,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+ren,Ren,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+hikaru,Hikaru,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+aoi,Aoi,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+kaede,Kaede,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+yuki,Yuki,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+sora,Sora,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+nao,Nao,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+akira,Akira,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+makoto,Makoto,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+rin,Rin,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+haruka,Haruka,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+rei,Rei,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+kohaku,Kohaku,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+nagi,Nagi,requires_individual_review,japanese,False,True,True,False,True,not_assessed,not_assessed
+kai,Kai,requires_individual_review,hawaiian,False,True,True,False,True,not_assessed,not_assessed
+lani,Lani,requires_individual_review,hawaiian,False,True,True,False,True,not_assessed,not_assessed
+makana,Makana,requires_individual_review,hawaiian,False,True,True,False,True,not_assessed,not_assessed
+kaimana,Kaimana,requires_individual_review,hawaiian,False,True,True,False,True,not_assessed,not_assessed
+tui,Tui,requires_individual_review,maori,False,True,True,False,True,not_assessed,not_assessed
+rangi,Rangi,requires_individual_review,maori,False,True,True,False,True,not_assessed,not_assessed
+mana,Mana,requires_individual_review,maori,False,True,True,False,True,not_assessed,not_assessed
+aroha,Aroha,requires_individual_review,maori,False,True,True,False,True,not_assessed,not_assessed
+wren,Wren,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+ash,Ash,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+oakley,Oakley,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+aspen,Aspen,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+reed,Reed,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+reagan,Reagan,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+rory,Rory,requires_individual_review,irish | scottish,False,True,True,False,True,not_assessed,not_assessed
+shannon,Shannon,requires_individual_review,irish | english,False,True,True,False,True,not_assessed,not_assessed
+kelly,Kelly,requires_individual_review,irish | english,False,False,True,False,True,not_assessed,not_assessed
+parker,Parker,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+hayden,Hayden,requires_individual_review,english,False,True,True,False,True,not_assessed,not_assessed
+cameron,Cameron,requires_individual_review,scottish | english,False,True,True,False,True,not_assessed,not_assessed
+ellis,Ellis,requires_individual_review,welsh | english,False,False,True,False,True,not_assessed,not_assessed
+auden,Auden,requires_individual_review,english,False,False,True,False,True,not_assessed,not_assessed
+adelaide,Adelaide,requires_individual_review,german,False,False,False,False,False,not_assessed,not_assessed
+agnes,Agnes,requires_individual_review,greek,False,False,False,False,False,not_assessed,not_assessed
+aisha,Aisha,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+beatrix,Beatrix,requires_individual_review,latin,False,False,False,False,False,not_assessed,not_assessed
+fatima,Fatima,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+josephine,Josephine,requires_individual_review,french | hebrew,False,False,False,False,False,not_assessed,not_assessed
+miriam,Miriam,requires_individual_review,hebrew,False,False,True,False,False,not_assessed,not_assessed
+esther,Esther,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+alaric,Alaric,requires_individual_review,gothic,False,False,False,False,False,not_assessed,not_assessed
+amir,Amir,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+asher,Asher,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+benedict,Benedict,requires_individual_review,latin,False,False,False,False,False,not_assessed,not_assessed
+omar,Omar,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+stefan,Stefan,requires_individual_review,greek | slavic,False,False,False,False,False,not_assessed,not_assessed
+tobias,Tobias,requires_individual_review,greek | hebrew,False,False,False,False,False,not_assessed,not_assessed
+xavier,Xavier,requires_individual_review,basque,False,False,False,False,False,not_assessed,not_assessed
+briar,Briar,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+dana,Dana,requires_individual_review,english,False,False,True,False,False,not_assessed,not_assessed
+leslie,Leslie,requires_individual_review,scottish,False,False,False,False,False,not_assessed,not_assessed
+lior,Lior,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+tal,Tal,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+arden,Arden,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+ingrid,Ingrid,requires_individual_review,norse | swedish,False,False,False,False,False,not_assessed,not_assessed
+niamh,Niamh,requires_individual_review,irish,False,False,False,False,False,not_assessed,not_assessed
+akiko,Akiko,requires_individual_review,japanese,False,False,False,False,False,not_assessed,not_assessed
+zuzanna,Zuzanna,requires_individual_review,polish,False,False,False,False,False,not_assessed,not_assessed
+sanaa,Sanaa,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+leif,Leif,requires_individual_review,norse,False,False,False,False,False,not_assessed,not_assessed
+kaito,Kaito,requires_individual_review,japanese,False,False,False,False,False,not_assessed,not_assessed
+idris,Idris,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+tariq,Tariq,requires_individual_review,arabic,False,False,False,False,False,not_assessed,not_assessed
+shai,Shai,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+alexis,Alexis,requires_individual_review,greek | english,False,False,False,False,False,not_assessed,not_assessed
+drew,Drew,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+adeline,Adeline,requires_individual_review,french | english,False,False,False,False,False,not_assessed,not_assessed
+agatha,Agatha,requires_individual_review,greek | english,False,False,False,False,False,not_assessed,not_assessed
+anouk,Anouk,requires_individual_review,dutch | french,True,False,False,False,False,not_assessed,not_assessed
+audrey,Audrey,requires_individual_review,english | french,False,False,False,False,False,not_assessed,not_assessed
+bridget,Bridget,requires_individual_review,irish | english,False,False,False,False,False,not_assessed,not_assessed
+celia,Celia,requires_individual_review,latin | english,False,False,False,False,False,not_assessed,not_assessed
+claudia,Claudia,requires_individual_review,latin | english,False,False,False,False,False,not_assessed,not_assessed
+daria,Daria,requires_individual_review,persian | slavic,False,False,False,False,False,not_assessed,not_assessed
+delia,Delia,requires_individual_review,greek,False,False,False,False,False,not_assessed,not_assessed
+fiona,Fiona,requires_individual_review,scottish,False,False,False,False,False,not_assessed,not_assessed
+irene,Irene,requires_individual_review,greek,False,False,False,False,False,not_assessed,not_assessed
+lydia,Lydia,requires_individual_review,greek,False,False,False,False,False,not_assessed,not_assessed
+noemi,Noemi,requires_individual_review,italian | slavic,False,False,False,False,False,not_assessed,not_assessed
+odette,Odette,requires_individual_review,french,False,False,False,False,False,not_assessed,not_assessed
+paloma,Paloma,requires_individual_review,spanish,False,False,False,False,False,not_assessed,not_assessed
+ruth,Ruth,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+serena,Serena,requires_individual_review,latin | italian,False,False,False,False,False,not_assessed,not_assessed
+abel,Abel,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+alfred,Alfred,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+bastian,Bastian,requires_individual_review,german,False,False,False,False,False,not_assessed,not_assessed
+caleb,Caleb,requires_individual_review,hebrew,False,False,False,False,False,not_assessed,not_assessed
+caspar,Caspar,requires_individual_review,persian | german,False,False,False,True,False,not_assessed,not_assessed
+cyrus,Cyrus,requires_individual_review,persian | greek,True,False,False,False,False,not_assessed,not_assessed
+dorian,Dorian,requires_individual_review,greek | english,True,False,False,False,False,not_assessed,not_assessed
+emilio,Emilio,requires_individual_review,italian | spanish,True,False,False,False,False,not_assessed,not_assessed
+hector,Hector,requires_individual_review,greek | english,False,False,False,False,False,not_assessed,not_assessed
+leonard,Leonard,requires_individual_review,german | english,False,False,False,False,False,not_assessed,not_assessed
+lucian,Lucian,requires_individual_review,latin | english,False,False,False,False,False,not_assessed,not_assessed
+matteo,Matteo,requires_individual_review,italian | hebrew,False,False,False,False,False,not_assessed,not_assessed
+nikolai,Nikolai,requires_individual_review,russian | slavic,False,False,False,False,False,not_assessed,not_assessed
+otto,Otto,requires_individual_review,german,False,False,False,False,False,not_assessed,not_assessed
+silas,Silas,requires_individual_review,latin | english,True,False,False,False,False,not_assessed,not_assessed
+victor,Victor,requires_individual_review,latin | english,False,False,False,False,False,not_assessed,not_assessed
+vincent,Vincent,requires_individual_review,latin | french | english,False,False,False,False,False,not_assessed,not_assessed
+ainsley,Ainsley,requires_individual_review,scottish | english,False,False,False,False,False,not_assessed,not_assessed
+hollis,Hollis,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+indigo,Indigo,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+lennox,Lennox,requires_individual_review,scottish,False,False,False,False,False,not_assessed,not_assessed
+noel,Noel,requires_individual_review,english | french,False,False,False,False,False,not_assessed,not_assessed
+rio,Rio,requires_individual_review,spanish | portuguese,False,False,False,False,False,not_assessed,not_assessed
+toni,Toni,requires_individual_review,english | finnish,True,False,False,False,False,not_assessed,not_assessed
+mischa,Mischa,requires_individual_review,dutch | german,False,False,False,False,False,not_assessed,not_assessed
+harley,Harley,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+kelsey,Kelsey,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+emerson,Emerson,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+ellery,Ellery,requires_individual_review,english,False,False,False,False,False,not_assessed,not_assessed
+dara,Dara,requires_individual_review,khmer,False,False,False,False,False,not_assessed,not_assessed
+val,Val,requires_individual_review,english,True,False,False,False,False,not_assessed,not_assessed
+devon,Devon,requires_individual_review,english,True,False,False,False,False,not_assessed,not_assessed
+darcy,Darcy,requires_individual_review,english | french,True,False,False,False,False,not_assessed,not_assessed
+vesna,Vesna,requires_individual_review,slavic,False,True,True,True,False,not_assessed,not_assessed
+mireille,Mireille,requires_individual_review,occitan | french,True,True,True,True,False,not_assessed,not_assessed
+eudora,Eudora,requires_individual_review,greek,False,True,True,True,False,not_assessed,not_assessed
+layla,Layla,requires_individual_review,arabic | english,False,True,True,True,False,not_assessed,not_assessed
+sayuri,Sayuri,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+svetlana,Svetlana,requires_individual_review,slavic,False,True,True,True,False,not_assessed,not_assessed
+mizuki,Mizuki,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+rosalind,Rosalind,requires_individual_review,english | german,False,True,True,True,False,not_assessed,not_assessed
+milena,Milena,requires_individual_review,slavic | italian,True,True,True,True,False,not_assessed,not_assessed
+sigrun,Sigrun,requires_individual_review,norse,True,True,True,True,False,not_assessed,not_assessed
+marisol,Marisol,requires_individual_review,spanish,True,True,True,True,False,not_assessed,not_assessed
+eglantine,Eglantine,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+ottilie,Ottilie,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+mirella,Mirella,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+cressida,Cressida,requires_individual_review,greek | english,True,True,True,True,False,not_assessed,not_assessed
+aki,Aki,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+hana,Hana,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+wolfgang,Wolfgang,requires_individual_review,german,False,True,True,True,False,not_assessed,not_assessed
+ansgar,Ansgar,requires_individual_review,german,False,True,True,True,False,not_assessed,not_assessed
+leopold,Leopold,requires_individual_review,german | english,False,True,True,True,False,not_assessed,not_assessed
+olaf,Olaf,requires_individual_review,norse,False,True,True,True,False,not_assessed,not_assessed
+gunnar,Gunnar,requires_individual_review,norse | swedish,False,True,True,True,False,not_assessed,not_assessed
+stanislav,Stanislav,requires_individual_review,slavic,False,True,True,True,False,not_assessed,not_assessed
+hiroshi,Hiroshi,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+bogdan,Bogdan,requires_individual_review,slavic,False,True,True,True,False,not_assessed,not_assessed
+enda,Enda,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+darius,Darius,requires_individual_review,persian | greek | latin,False,True,True,True,False,not_assessed,not_assessed
+luis,Luis,requires_individual_review,spanish,True,True,True,True,False,not_assessed,not_assessed
+joaquim,Joaquim,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+basil,Basil,requires_individual_review,english | greek,False,True,True,True,False,not_assessed,not_assessed
+radu,Radu,requires_individual_review,romanian | slavic,False,True,True,True,False,not_assessed,not_assessed
+keane,Keane,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+kaoru,Kaoru,requires_individual_review,japanese,False,True,True,True,False,not_assessed,not_assessed
+hikari,Hikari,requires_individual_review,japanese,False,True,True,True,False,not_assessed,not_assessed
+nozomi,Nozomi,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+hinata,Hinata,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+ashley,Ashley,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+whitney,Whitney,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+shirley,Shirley,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+marley,Marley,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+tracy,Tracy,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+sunny,Sunny,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+sky,Sky,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+lynn,Lynn,requires_individual_review,english | welsh,False,True,True,True,False,not_assessed,not_assessed
+marlowe,Marlowe,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+chiaki,Chiaki,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+hiromi,Hiromi,requires_individual_review,japanese,True,True,True,True,False,not_assessed,not_assessed
+alva,Alva,requires_individual_review,swedish | english,True,True,True,True,False,not_assessed,not_assessed
+merritt,Merritt,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+linden,Linden,requires_individual_review,english | german | dutch,False,True,True,True,False,not_assessed,not_assessed
+eleanor,Eleanor,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+cordelia,Cordelia,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+imogen,Imogen,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+juliet,Juliet,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+tabitha,Tabitha,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+winifred,Winifred,requires_individual_review,english | welsh,True,True,True,True,False,not_assessed,not_assessed
+bronwen,Bronwen,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+catriona,Catriona,requires_individual_review,irish | scottish,True,True,True,True,False,not_assessed,not_assessed
+deirdre,Deirdre,requires_individual_review,english | irish,True,True,True,True,False,not_assessed,not_assessed
+eilidh,Eilidh,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+fenella,Fenella,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+isolde,Isolde,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+maeve,Maeve,requires_individual_review,irish | english,False,True,True,True,False,not_assessed,not_assessed
+nuala,Nuala,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+saoirse,Saoirse,requires_individual_review,irish,False,True,True,True,False,not_assessed,not_assessed
+tamsin,Tamsin,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+harriet,Harriet,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+octavia,Octavia,requires_individual_review,english | spanish | romanian | latin,True,True,True,True,False,not_assessed,not_assessed
+lavinia,Lavinia,requires_individual_review,italian | romanian,True,True,True,True,False,not_assessed,not_assessed
+philippa,Philippa,requires_individual_review,english | german,True,True,True,True,False,not_assessed,not_assessed
+rosamund,Rosamund,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+gwendolyn,Gwendolyn,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+henrietta,Henrietta,requires_individual_review,english | finnish | swedish,True,True,True,True,False,not_assessed,not_assessed
+edmund,Edmund,requires_individual_review,english | german | polish,False,True,True,True,False,not_assessed,not_assessed
+gideon,Gideon,requires_individual_review,hebrew | english | dutch,False,True,True,True,False,not_assessed,not_assessed
+jasper,Jasper,requires_individual_review,english | dutch,True,True,True,True,False,not_assessed,not_assessed
+ambrose,Ambrose,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+barnaby,Barnaby,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+cormac,Cormac,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+declan,Declan,requires_individual_review,irish | english,True,True,True,True,False,not_assessed,not_assessed
+ewan,Ewan,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+fergus,Fergus,requires_individual_review,irish | scottish,False,True,True,True,False,not_assessed,not_assessed
+gareth,Gareth,requires_individual_review,welsh | english,True,True,True,True,False,not_assessed,not_assessed
+hamish,Hamish,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+ivor,Ivor,requires_individual_review,irish | scottish | welsh | english,True,True,True,True,False,not_assessed,not_assessed
+lachlan,Lachlan,requires_individual_review,scottish | english,True,True,True,True,False,not_assessed,not_assessed
+malcolm,Malcolm,requires_individual_review,scottish | english,False,True,True,True,False,not_assessed,not_assessed
+nigel,Nigel,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+orson,Orson,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+percival,Percival,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+rufus,Rufus,requires_individual_review,english | latin,False,True,True,True,False,not_assessed,not_assessed
+sebastian,Sebastian,requires_individual_review,german | english | swedish | danish | polish,True,True,True,True,False,not_assessed,not_assessed
+ulysses,Ulysses,requires_individual_review,english | latin,True,True,True,True,False,not_assessed,not_assessed
+walter,Walter,requires_individual_review,english | german | swedish | danish | polish,False,True,True,True,False,not_assessed,not_assessed
+zachary,Zachary,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+niall,Niall,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+brendan,Brendan,requires_individual_review,irish | english | breton,False,True,True,True,False,not_assessed,not_assessed
+donovan,Donovan,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+griffin,Griffin,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+hugh,Hugh,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+torsten,Torsten,requires_individual_review,swedish | danish | german,False,True,True,True,False,not_assessed,not_assessed
+saga,Saga,requires_individual_review,swedish | icelandic,True,True,True,True,False,not_assessed,not_assessed
+signe,Signe,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+tove,Tove,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+henrik,Henrik,requires_individual_review,swedish | danish | german,True,True,True,True,False,not_assessed,not_assessed
+matti,Matti,requires_individual_review,finnish,True,True,True,True,False,not_assessed,not_assessed
+aino,Aino,requires_individual_review,finnish,False,True,True,True,False,not_assessed,not_assessed
+tuomas,Tuomas,requires_individual_review,finnish,True,True,True,True,False,not_assessed,not_assessed
+lauri,Lauri,requires_individual_review,finnish,True,True,True,True,False,not_assessed,not_assessed
+elsa,Elsa,requires_individual_review,german | swedish | finnish,True,True,True,True,False,not_assessed,not_assessed
+oskar,Oskar,requires_individual_review,german | swedish | danish | finnish | polish,True,True,True,True,False,not_assessed,not_assessed
+wojciech,Wojciech,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+jakub,Jakub,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+katarzyna,Katarzyna,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+agnieszka,Agnieszka,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+ivan,Ivan,requires_individual_review,russian | ukrainian,True,True,True,True,False,not_assessed,not_assessed
+olga,Olga,requires_individual_review,russian | polish,True,True,True,True,False,not_assessed,not_assessed
+tamara,Tamara,requires_individual_review,russian | ukrainian,True,True,True,True,False,not_assessed,not_assessed
+pavel,Pavel,requires_individual_review,russian,True,True,True,True,False,not_assessed,not_assessed
+ilya,Ilya,requires_individual_review,russian,True,True,True,True,False,not_assessed,not_assessed
+ludmila,Ludmila,requires_individual_review,russian,False,True,True,True,False,not_assessed,not_assessed
+galina,Galina,requires_individual_review,russian,True,True,True,True,False,not_assessed,not_assessed
+tiago,Tiago,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+beatriz,Beatriz,requires_individual_review,spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+catarina,Catarina,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+filipe,Filipe,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+fernando,Fernando,requires_individual_review,spanish | portuguese | italian,True,True,True,True,False,not_assessed,not_assessed
+duarte,Duarte,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+consuelo,Consuelo,requires_individual_review,spanish,False,True,True,True,False,not_assessed,not_assessed
+elvira,Elvira,requires_individual_review,spanish | italian | portuguese,True,True,True,True,False,not_assessed,not_assessed
+ignacio,Ignacio,requires_individual_review,spanish,True,True,True,True,False,not_assessed,not_assessed
+ainhoa,Ainhoa,requires_individual_review,basque,True,True,True,True,False,not_assessed,not_assessed
+xabier,Xabier,requires_individual_review,basque,True,True,True,True,False,not_assessed,not_assessed
+aoife,Aoife,requires_individual_review,irish,False,True,True,True,False,not_assessed,not_assessed
+fionn,Fionn,requires_individual_review,irish,False,True,True,True,False,not_assessed,not_assessed
+tadhg,Tadhg,requires_individual_review,irish,False,True,True,True,False,not_assessed,not_assessed
+sorcha,Sorcha,requires_individual_review,irish | scottish,True,True,True,True,False,not_assessed,not_assessed
+angus,Angus,requires_individual_review,scottish | irish,True,True,True,True,False,not_assessed,not_assessed
+duncan,Duncan,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+ailsa,Ailsa,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+branwen,Branwen,requires_individual_review,welsh,False,True,True,True,False,not_assessed,not_assessed
+carys,Carys,requires_individual_review,welsh,False,True,True,True,False,not_assessed,not_assessed
+dafydd,Dafydd,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+emrys,Emrys,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+gwen,Gwen,requires_individual_review,welsh,False,True,True,True,False,not_assessed,not_assessed
+gwyneth,Gwyneth,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+megan,Megan,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+rhiannon,Rhiannon,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+anwen,Anwen,requires_individual_review,welsh,False,True,True,True,False,not_assessed,not_assessed
+gethin,Gethin,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+aurelia,Aurelia,requires_individual_review,romanian | italian | spanish | polish,True,True,True,True,False,not_assessed,not_assessed
+sabine,Sabine,requires_individual_review,french | german | dutch | danish,True,True,True,True,False,not_assessed,not_assessed
+rosalie,Rosalie,requires_individual_review,french | german | dutch | english,True,True,True,True,False,not_assessed,not_assessed
+elin,Elin,requires_individual_review,swedish | danish | welsh,True,True,True,True,False,not_assessed,not_assessed
+tilda,Tilda,requires_individual_review,english | swedish | finnish,True,True,True,True,False,not_assessed,not_assessed
+ingeborg,Ingeborg,requires_individual_review,swedish | danish | german,True,True,True,True,False,not_assessed,not_assessed
+cecilia,Cecilia,requires_individual_review,english | italian | spanish | swedish | danish | dutch | romanian | finnish,True,True,True,True,False,not_assessed,not_assessed
+dorothea,Dorothea,requires_individual_review,german | dutch | english | greek,False,True,True,True,False,not_assessed,not_assessed
+flora,Flora,requires_individual_review,english | italian | spanish | portuguese | german | dutch | french | greek | albanian,False,True,True,True,False,not_assessed,not_assessed
+anselm,Anselm,requires_individual_review,german | english,True,True,True,True,False,not_assessed,not_assessed
+konrad,Konrad,requires_individual_review,german | swedish | danish | polish,True,True,True,True,False,not_assessed,not_assessed
+sven,Sven,requires_individual_review,swedish | danish | german | dutch,False,True,True,True,False,not_assessed,not_assessed
+ilmari,Ilmari,requires_individual_review,finnish,True,True,True,True,False,not_assessed,not_assessed
+rodrigo,Rodrigo,requires_individual_review,spanish | portuguese | italian,True,True,True,True,False,not_assessed,not_assessed
+cesare,Cesare,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+rhodri,Rhodri,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+ulrike,Ulrike,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+lucille,Lucille,requires_individual_review,french | english,True,True,True,True,False,not_assessed,not_assessed
+mabel,Mabel,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+katja,Katja,requires_individual_review,german | danish | swedish | finnish | dutch,True,True,True,True,False,not_assessed,not_assessed
+noelle,Noelle,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+gwenllian,Gwenllian,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+ione,Ione,requires_individual_review,greek | english | portuguese,False,True,True,True,False,not_assessed,not_assessed
+fleur,Fleur,requires_individual_review,french | dutch | english,False,True,True,True,False,not_assessed,not_assessed
+mairead,Mairead,requires_individual_review,scottish,True,True,True,True,False,not_assessed,not_assessed
+zofia,Zofia,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+solveig,Solveig,requires_individual_review,swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+ilse,Ilse,requires_individual_review,german | dutch,True,True,True,True,False,not_assessed,not_assessed
+ursula,Ursula,requires_individual_review,english | swedish | danish | german | dutch | finnish,False,True,True,True,False,not_assessed,not_assessed
+maren,Maren,requires_individual_review,danish,True,True,True,True,False,not_assessed,not_assessed
+brigitte,Brigitte,requires_individual_review,french | german | dutch,True,True,True,True,False,not_assessed,not_assessed
+marius,Marius,requires_individual_review,romanian | german | dutch | danish | french,True,True,True,True,False,not_assessed,not_assessed
+bruno,Bruno,requires_individual_review,german | italian | spanish | portuguese | french | polish,True,True,True,True,False,not_assessed,not_assessed
+cillian,Cillian,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+owain,Owain,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+hendrik,Hendrik,requires_individual_review,dutch | german,True,True,True,True,False,not_assessed,not_assessed
+lennart,Lennart,requires_individual_review,swedish | danish | finnish | dutch,True,True,True,True,False,not_assessed,not_assessed
+roland,Roland,requires_individual_review,english | french | german | swedish | dutch | polish | albanian | georgian,True,True,True,True,False,not_assessed,not_assessed
+matthias,Matthias,requires_individual_review,german | french | dutch,True,True,True,True,False,not_assessed,not_assessed
+salvatore,Salvatore,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+giorgio,Giorgio,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+eero,Eero,requires_individual_review,finnish,True,True,True,True,False,not_assessed,not_assessed
+mikael,Mikael,requires_individual_review,swedish | danish | icelandic | finnish | breton,True,True,True,True,False,not_assessed,not_assessed
+edith,Edith,requires_individual_review,english | german | swedish | danish | dutch,True,True,True,True,False,not_assessed,not_assessed
+ragnhild,Ragnhild,requires_individual_review,swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+aleksandra,Aleksandra,requires_individual_review,russian | polish | finnish | georgian,True,True,True,True,False,not_assessed,not_assessed
+sanna,Sanna,requires_individual_review,swedish | finnish,True,True,True,True,False,not_assessed,not_assessed
+dorota,Dorota,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+casimir,Casimir,requires_individual_review,english | french,True,True,True,True,False,not_assessed,not_assessed
+ottilia,Ottilia,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+albert,Albert,requires_individual_review,english | german,False,True,True,True,False,not_assessed,not_assessed
+amos,Amos,requires_individual_review,english | hebrew,False,True,True,True,False,not_assessed,not_assessed
+bernard,Bernard,requires_individual_review,english | french | dutch | polish,True,True,True,True,False,not_assessed,not_assessed
+cecil,Cecil,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+clifford,Clifford,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+dorothy,Dorothy,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+edgar,Edgar,requires_individual_review,english | french | portuguese | german,True,True,True,True,False,not_assessed,not_assessed
+edwin,Edwin,requires_individual_review,english | dutch,False,True,True,True,False,not_assessed,not_assessed
+eliza,Eliza,requires_individual_review,english | polish | portuguese | romanian,True,True,True,True,False,not_assessed,not_assessed
+emmett,Emmett,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+enzo,Enzo,requires_individual_review,italian | french,True,True,True,True,False,not_assessed,not_assessed
+ernest,Ernest,requires_individual_review,english | french | polish,False,True,True,True,False,not_assessed,not_assessed
+felicity,Felicity,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+gerald,Gerald,requires_individual_review,english | german | dutch,False,True,True,True,False,not_assessed,not_assessed
+gilbert,Gilbert,requires_individual_review,english | french | dutch,False,True,True,True,False,not_assessed,not_assessed
+gloria,Gloria,requires_individual_review,english | spanish | italian | german,False,True,True,True,False,not_assessed,not_assessed
+hannah,Hannah,requires_individual_review,english | hebrew | german | dutch | arabic,False,True,True,True,False,not_assessed,not_assessed
+harold,Harold,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+helena,Helena,requires_individual_review,german | dutch | swedish | danish | portuguese | polish | english,True,True,True,True,False,not_assessed,not_assessed
+herbert,Herbert,requires_individual_review,english | german | dutch | swedish | french,True,True,True,True,False,not_assessed,not_assessed
+homer,Homer,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+irving,Irving,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+jane,Jane,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+jasmine,Jasmine,requires_individual_review,english | french,True,True,True,True,False,not_assessed,not_assessed
+judith,Judith,requires_individual_review,english | hebrew | german | dutch | swedish | danish | spanish | french,False,True,True,True,False,not_assessed,not_assessed
+june,June,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+kate,Kate,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+keith,Keith,requires_individual_review,english | scottish,True,True,True,True,False,not_assessed,not_assessed
+laura,Laura,requires_individual_review,english | spanish | italian | portuguese | romanian | french | german | dutch | polish | swedish | danish | finnish,False,True,True,True,False,not_assessed,not_assessed
+leah,Leah,requires_individual_review,english | hebrew,True,True,True,True,False,not_assessed,not_assessed
+leona,Leona,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+lillian,Lillian,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+lionel,Lionel,requires_individual_review,french | english,True,True,True,True,False,not_assessed,not_assessed
+louisa,Louisa,requires_individual_review,english | german | dutch | french,True,True,True,True,False,not_assessed,not_assessed
+lucy,Lucy,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+margaret,Margaret,requires_individual_review,english,False,True,True,True,False,not_assessed,not_assessed
+martha,Martha,requires_individual_review,english | swedish | danish | dutch | german | greek | spanish,False,True,True,True,False,not_assessed,not_assessed
+martin,Martin,requires_individual_review,english | french | german | swedish | danish | russian | romanian | polish,True,True,True,True,False,not_assessed,not_assessed
+mary,Mary,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+evelyn,Evelyn,requires_individual_review,english | german,True,True,True,True,False,not_assessed,not_assessed
+maurice,Maurice,requires_individual_review,french | english,True,True,True,True,False,not_assessed,not_assessed
+melissa,Melissa,requires_individual_review,english | dutch | greek,False,True,True,True,False,not_assessed,not_assessed
+norman,Norman,requires_individual_review,english | german,False,True,True,True,False,not_assessed,not_assessed
+olive,Olive,requires_individual_review,english | french,True,True,True,True,False,not_assessed,not_assessed
+patrick,Patrick,requires_individual_review,irish | english | french | german | danish | swedish,False,True,True,True,False,not_assessed,not_assessed
+penny,Penny,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+rebecca,Rebecca,requires_individual_review,english | italian | swedish | german | dutch,True,True,True,True,False,not_assessed,not_assessed
+reuben,Reuben,requires_individual_review,hebrew | english,False,True,True,True,False,not_assessed,not_assessed
+roger,Roger,requires_individual_review,english | french | swedish | german | dutch,False,True,True,True,False,not_assessed,not_assessed
+ronald,Ronald,requires_individual_review,scottish | english | dutch | german,True,True,True,True,False,not_assessed,not_assessed
+ottoline,Ottoline,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+anneliese,Anneliese,requires_individual_review,german | dutch,True,True,True,True,False,not_assessed,not_assessed
+bertha,Bertha,requires_individual_review,german | english,True,True,True,True,False,not_assessed,not_assessed
+bettina,Bettina,requires_individual_review,german | danish | italian,True,True,True,True,False,not_assessed,not_assessed
+cosima,Cosima,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+dagmar,Dagmar,requires_individual_review,danish | swedish | icelandic | german,True,True,True,True,False,not_assessed,not_assessed
+eustace,Eustace,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+ferdinand,Ferdinand,requires_individual_review,german | french | dutch | english,True,True,True,True,False,not_assessed,not_assessed
+gisele,Gisele,requires_individual_review,portuguese,True,True,True,True,False,not_assessed,not_assessed
+gregor,Gregor,requires_individual_review,german | scottish,True,True,True,True,False,not_assessed,not_assessed
+gustav,Gustav,requires_individual_review,swedish | danish | german,True,True,True,True,False,not_assessed,not_assessed
+heidi,Heidi,requires_individual_review,german | danish | swedish | finnish | english,True,True,True,True,False,not_assessed,not_assessed
+helmut,Helmut,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+ingmar,Ingmar,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+jorge,Jorge,requires_individual_review,spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+kasper,Kasper,requires_individual_review,dutch | danish | swedish | finnish,True,True,True,True,False,not_assessed,not_assessed
+leopoldine,Leopoldine,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+lothar,Lothar,requires_individual_review,german,False,True,True,True,False,not_assessed,not_assessed
+marcel,Marcel,requires_individual_review,french | dutch | german | polish,True,True,True,True,False,not_assessed,not_assessed
+nils,Nils,requires_individual_review,swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+ottokar,Ottokar,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+pascal,Pascal,requires_individual_review,french | german | dutch,False,True,True,True,False,not_assessed,not_assessed
+rolf,Rolf,requires_individual_review,german | swedish | danish | english,True,True,True,True,False,not_assessed,not_assessed
+rupert,Rupert,requires_individual_review,german | english,True,True,True,True,False,not_assessed,not_assessed
+sigmund,Sigmund,requires_individual_review,german | english | norse,True,True,True,True,False,not_assessed,not_assessed
+sybil,Sybil,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+thorsten,Thorsten,requires_individual_review,swedish | danish | german,True,True,True,True,False,not_assessed,not_assessed
+ulf,Ulf,requires_individual_review,swedish | danish | german,False,True,True,True,False,not_assessed,not_assessed
+viggo,Viggo,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+wilhelmina,Wilhelmina,requires_individual_review,dutch | german | english,True,True,True,True,False,not_assessed,not_assessed
+yvonne,Yvonne,requires_individual_review,french | english | german | dutch | swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+anselma,Anselma,requires_individual_review,spanish | italian | german,True,True,True,True,False,not_assessed,not_assessed
+bodil,Bodil,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+dieter,Dieter,requires_individual_review,german,False,True,True,True,False,not_assessed,not_assessed
+fritz,Fritz,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+hedwig,Hedwig,requires_individual_review,german | dutch,True,True,True,True,False,not_assessed,not_assessed
+kaspar,Kaspar,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+lilja,Lilja,requires_individual_review,icelandic | finnish,True,True,True,True,False,not_assessed,not_assessed
+mattias,Mattias,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+oda,Oda,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+petra,Petra,requires_individual_review,german | dutch | spanish | swedish | finnish | english,True,True,True,True,False,not_assessed,not_assessed
+rune,Rune,requires_individual_review,danish | swedish,False,True,True,True,False,not_assessed,not_assessed
+siv,Siv,requires_individual_review,swedish | norse,False,True,True,True,False,not_assessed,not_assessed
+tilly,Tilly,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+vilma,Vilma,requires_individual_review,spanish | portuguese | finnish | german | swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+wanda,Wanda,requires_individual_review,polish | english | german | french,True,True,True,True,False,not_assessed,not_assessed
+aksel,Aksel,requires_individual_review,danish,True,True,True,True,False,not_assessed,not_assessed
+karin,Karin,requires_individual_review,swedish | danish | german | dutch | finnish,True,True,True,True,False,not_assessed,not_assessed
+mette,Mette,requires_individual_review,danish,True,True,True,True,False,not_assessed,not_assessed
+sigurd,Sigurd,requires_individual_review,swedish | danish | norse,True,True,True,True,False,not_assessed,not_assessed
+leander,Leander,requires_individual_review,greek,True,True,True,True,False,not_assessed,not_assessed
+lysander,Lysander,requires_individual_review,greek,True,True,True,True,False,not_assessed,not_assessed
+xanthe,Xanthe,requires_individual_review,greek,False,True,True,True,False,not_assessed,not_assessed
+pelagia,Pelagia,requires_individual_review,greek | polish,True,True,True,True,False,not_assessed,not_assessed
+rhea,Rhea,requires_individual_review,greek,True,True,True,True,False,not_assessed,not_assessed
+ansel,Ansel,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+bram,Bram,requires_individual_review,english | dutch,True,True,True,True,False,not_assessed,not_assessed
+hallie,Hallie,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+farah,Farah,requires_individual_review,arabic | persian,False,True,True,True,False,not_assessed,not_assessed
+zora,Zora,requires_individual_review,slavic,False,True,True,True,False,not_assessed,not_assessed
+tegan,Tegan,requires_individual_review,welsh | english,False,True,True,True,False,not_assessed,not_assessed
+bronagh,Bronagh,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+cathal,Cathal,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+brigid,Brigid,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+fintan,Fintan,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+gwilym,Gwilym,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+heledd,Heledd,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+iolo,Iolo,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+nerys,Nerys,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+carwyn,Carwyn,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+glenys,Glenys,requires_individual_review,welsh,True,True,True,True,False,not_assessed,not_assessed
+dermot,Dermot,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+eamon,Eamon,requires_individual_review,irish,True,True,True,True,False,not_assessed,not_assessed
+kieran,Kieran,requires_individual_review,irish | english,True,True,True,True,False,not_assessed,not_assessed
+dagny,Dagny,requires_individual_review,swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+vidar,Vidar,requires_individual_review,swedish | norse,True,True,True,True,False,not_assessed,not_assessed
+stellan,Stellan,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+bertil,Bertil,requires_individual_review,swedish | danish,True,True,True,True,False,not_assessed,not_assessed
+hedda,Hedda,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+nolan,Nolan,requires_individual_review,english | french,True,True,True,True,False,not_assessed,not_assessed
+odile,Odile,requires_individual_review,french,True,True,True,True,False,not_assessed,not_assessed
+quincy,Quincy,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+soraya,Soraya,requires_individual_review,persian | spanish | french | portuguese,True,True,True,True,False,not_assessed,not_assessed
+thaddeus,Thaddeus,requires_individual_review,english,True,True,True,True,False,not_assessed,not_assessed
+ulla,Ulla,requires_individual_review,swedish | danish | finnish | german,True,True,True,True,False,not_assessed,not_assessed
+wilma,Wilma,requires_individual_review,german | dutch | english | swedish,True,True,True,True,False,not_assessed,not_assessed
+cornelia,Cornelia,requires_individual_review,german | romanian | italian | dutch | english,True,True,True,True,False,not_assessed,not_assessed
+fridolin,Fridolin,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+inga,Inga,requires_individual_review,swedish | danish | icelandic | finnish | german,True,True,True,True,False,not_assessed,not_assessed
+jelena,Jelena,requires_individual_review,slavic,True,True,True,True,False,not_assessed,not_assessed
+katrin,Katrin,requires_individual_review,german | swedish,True,True,True,True,False,not_assessed,not_assessed
+lidia,Lidia,requires_individual_review,polish | italian | spanish | romanian | georgian,True,True,True,True,False,not_assessed,not_assessed
+mirko,Mirko,requires_individual_review,slavic | italian,False,True,True,True,False,not_assessed,not_assessed
+nadine,Nadine,requires_individual_review,french | german | english | dutch,True,True,True,True,False,not_assessed,not_assessed
+tadeusz,Tadeusz,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+ulrich,Ulrich,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+kasimir,Kasimir,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+leila,Leila,requires_individual_review,persian | arabic | english | french | georgian,True,True,True,True,False,not_assessed,not_assessed
+gisella,Gisella,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+viktor,Viktor,requires_individual_review,swedish | danish | icelandic | finnish | german,True,True,True,True,False,not_assessed,not_assessed
+anselmo,Anselmo,requires_individual_review,italian | spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+fabrizio,Fabrizio,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+giovanni,Giovanni,requires_individual_review,italian,True,True,True,True,False,not_assessed,not_assessed
+leopoldo,Leopoldo,requires_individual_review,italian | spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+matilda,Matilda,requires_individual_review,english | swedish | finnish,False,True,True,True,False,not_assessed,not_assessed
+valeria,Valeria,requires_individual_review,italian | spanish | romanian | german | russian | ukrainian | latin,True,True,True,True,False,not_assessed,not_assessed
+arvid,Arvid,requires_individual_review,swedish,False,True,True,True,False,not_assessed,not_assessed
+bjarne,Bjarne,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+freja,Freja,requires_individual_review,danish | swedish,True,True,True,True,False,not_assessed,not_assessed
+gudrun,Gudrun,requires_individual_review,norse | swedish | danish | german,False,True,True,True,False,not_assessed,not_assessed
+linus,Linus,requires_individual_review,greek | swedish | danish | german,False,True,True,True,False,not_assessed,not_assessed
+pieter,Pieter,requires_individual_review,dutch,True,True,True,True,False,not_assessed,not_assessed
+rafaela,Rafaela,requires_individual_review,spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+wilhelm,Wilhelm,requires_individual_review,german | polish,True,True,True,True,False,not_assessed,not_assessed
+yannick,Yannick,requires_individual_review,breton | french,True,True,True,True,False,not_assessed,not_assessed
+isidore,Isidore,requires_individual_review,english | french | georgian,False,True,True,True,False,not_assessed,not_assessed
+lucius,Lucius,requires_individual_review,latin | english,False,True,True,True,False,not_assessed,not_assessed
+nikolaus,Nikolaus,requires_individual_review,german,True,True,True,True,False,not_assessed,not_assessed
+hilario,Hilario,requires_individual_review,spanish,True,True,True,True,False,not_assessed,not_assessed
+tomas,Tomas,requires_individual_review,swedish,True,True,True,True,False,not_assessed,not_assessed
+faustina,Faustina,requires_individual_review,latin | italian | spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed
+kristian,Kristian,requires_individual_review,swedish | danish | finnish,True,True,True,True,False,not_assessed,not_assessed
+marek,Marek,requires_individual_review,polish,True,True,True,True,False,not_assessed,not_assessed
+carolina,Carolina,requires_individual_review,italian | spanish | portuguese | english | swedish,True,True,True,True,False,not_assessed,not_assessed
+agathe,Agathe,requires_individual_review,french | german,True,True,True,True,False,not_assessed,not_assessed
+cassian,Cassian,requires_individual_review,latin,True,True,True,True,False,not_assessed,not_assessed
+paulina,Paulina,requires_individual_review,spanish | portuguese | polish | swedish | english | latin,True,True,True,True,False,not_assessed,not_assessed
+emilia,Emilia,requires_individual_review,italian | spanish | romanian | finnish | polish | german | swedish | danish | english | greek,True,True,True,True,False,not_assessed,not_assessed
+magdalena,Magdalena,requires_individual_review,polish | german | dutch | swedish | danish | spanish | occitan | romanian | english,True,True,True,True,False,not_assessed,not_assessed
+sabrina,Sabrina,requires_individual_review,english | italian | german | french | spanish | portuguese,True,True,True,True,False,not_assessed,not_assessed

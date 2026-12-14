@@ -1,0 +1,721 @@
+{
+  "methodology": {
+    "en": "Meanings are curated from established onomastic references. Uncertain origins are explicitly labeled. Popular and rare are editorial collections, not live statistical rankings. Popularity snapshots are dated and sourced.",
+    "de": "Bedeutungen stammen aus etablierten namenkundlichen Quellen. Unsichere Herkunft wird ausdrücklich gekennzeichnet. Beliebt und selten sind redaktionelle Sammlungen, keine Live-Statistiken. Beliebtheitsdaten sind datiert und belegt.",
+    "es": "Los significados proceden de referencias onomásticas establecidas. Los orígenes inciertos se señalan. Popular y raro son colecciones editoriales, no estadísticas en vivo. Las cifras tienen fecha y fuente.",
+    "fr": "Les sens proviennent de références onomastiques établies. Les origines incertaines sont signalées. Populaire et rare sont des collections éditoriales, pas des statistiques en direct. Les chiffres sont datés et sourcés.",
+    "it": "I significati provengono da riferimenti onomastici consolidati. Le origini incerte sono indicate. Popolare e raro sono raccolte editoriali, non statistiche in tempo reale. I dati sono datati e documentati.",
+    "uk": "Значення дібрано з визнаних ономастичних джерел. Невизначене походження позначено. Популярні та рідкісні — редакційні добірки, не статистика в реальному часі. Дані датовано та підтверджено джерелами."
+  },
+  "references": [
+    {
+      "title": "Behind the Name",
+      "url": "https://www.behindthename.com/",
+      "type": "onomastic-reference"
+    },
+    {
+      "title": "Oxford Dictionary of First Names",
+      "url": "https://www.oxfordreference.com/",
+      "type": "onomastic-reference"
+    },
+    {
+      "title": "Social Security Administration — 2024 names",
+      "url": "https://www.ssa.gov/news/en/press/releases/2025-05-09.html",
+      "type": "popularity"
+    },
+    {
+      "title": "Gesellschaft für deutsche Sprache — 2024 names",
+      "url": "https://gfds.de/die-beliebtesten-vornamen-2024/",
+      "type": "popularity"
+    },
+    {
+      "title": "Franceinfo — INSEE 2024 names",
+      "url": "https://www.franceinfo.fr/societe/enfance-et-adolescence/gabriel-louise-jade-raphael-ambre-louis-quels-ont-ete-les-prenoms-les-plus-donnes-en-france-en-2024_7367473.html",
+      "type": "popularity"
+    }
+  ],
+  "nameReferences": {
+    "santiago": [
+      "https://www.behindthename.com/name/santiago"
+    ],
+    "noah": [
+      "https://www.behindthename.com/name/noah-1"
+    ],
+    "fabian": [
+      "https://www.behindthename.com/name/fabian",
+      "https://www.behindthename.com/name/fabius"
+    ],
+    "oscar": [
+      "https://www.behindthename.com/name/oscar"
+    ],
+    "riley": [
+      "https://www.behindthename.com/name/riley"
+    ],
+    "lena": [
+      "https://www.behindthename.com/name/lena"
+    ],
+    "isla": [
+      "https://www.behindthename.com/name/isla"
+    ],
+    "shiloh": [
+      "https://www.behindthename.com/name/shiloh"
+    ],
+    "adelaide": [
+      "https://www.behindthename.com/name/adelaide"
+    ],
+    "agnes": [
+      "https://www.behindthename.com/name/agnes"
+    ],
+    "aisha": [
+      "https://www.behindthename.com/name/aisha"
+    ],
+    "beatrix": [
+      "https://www.behindthename.com/name/beatrix"
+    ],
+    "fatima": [
+      "https://www.behindthename.com/name/fatima"
+    ],
+    "josephine": [
+      "https://www.behindthename.com/name/jose10phine",
+      "https://www.behindthename.com/name/joseph"
+    ],
+    "miriam": [
+      "https://www.behindthename.com/name/miriam"
+    ],
+    "esther": [
+      "https://www.behindthename.com/name/esther"
+    ],
+    "alaric": [
+      "https://www.behindthename.com/name/alaric"
+    ],
+    "amir": [
+      "https://www.behindthename.com/name/amir-1"
+    ],
+    "asher": [
+      "https://www.behindthename.com/name/asher"
+    ],
+    "benedict": [
+      "https://www.behindthename.com/name/benedict"
+    ],
+    "omar": [
+      "https://www.behindthename.com/name/omar-1",
+      "https://www.behindthename.com/name/umar"
+    ],
+    "stefan": [
+      "https://www.behindthename.com/name/stefan",
+      "https://www.behindthename.com/name/stephen"
+    ],
+    "tobias": [
+      "https://www.behindthename.com/name/tobias"
+    ],
+    "xavier": [
+      "https://www.behindthename.com/name/xavier"
+    ],
+    "briar": [
+      "https://www.behindthename.com/name/briar"
+    ],
+    "dana": [
+      "https://www.behindthename.com/name/dana-2"
+    ],
+    "leslie": [
+      "https://www.behindthename.com/name/leslie"
+    ],
+    "lior": [
+      "https://www.behindthename.com/name/lior"
+    ],
+    "tal": [
+      "https://www.behindthename.com/name/tal"
+    ],
+    "arden": [
+      "https://www.behindthename.com/name/arden"
+    ],
+    "ingrid": [
+      "https://www.behindthename.com/name/ingrid"
+    ],
+    "niamh": [
+      "https://www.behindthename.com/name/niamh"
+    ],
+    "akiko": [
+      "https://www.behindthename.com/name/akiko"
+    ],
+    "zuzanna": [
+      "https://www.behindthename.com/name/zuzanna",
+      "https://www.behindthename.com/name/susanna"
+    ],
+    "sanaa": [
+      "https://www.behindthename.com/name/sanaa"
+    ],
+    "leif": [
+      "https://www.behindthename.com/name/leif"
+    ],
+    "kaito": [
+      "https://www.behindthename.com/name/kaito"
+    ],
+    "idris": [
+      "https://www.behindthename.com/name/idris-1"
+    ],
+    "tariq": [
+      "https://www.behindthename.com/name/tariq"
+    ],
+    "shai": [
+      "https://www.behindthename.com/name/shai"
+    ],
+    "alexis": [
+      "https://www.behindthename.com/name/alexis"
+    ],
+    "drew": [
+      "https://www.behindthename.com/name/drew"
+    ],
+    "adeline": [
+      "https://www.behindthename.com/name/adeline",
+      "https://www.behindthename.com/name/adelina"
+    ],
+    "agatha": [
+      "https://www.behindthename.com/name/agatha"
+    ],
+    "anouk": [
+      "https://www.behindthename.com/name/anouk"
+    ],
+    "audrey": [
+      "https://www.behindthename.com/name/audrey"
+    ],
+    "bridget": [
+      "https://www.behindthename.com/name/bridget"
+    ],
+    "celia": [
+      "https://www.behindthename.com/name/celia",
+      "https://www.behindthename.com/name/caelius"
+    ],
+    "claudia": [
+      "https://www.behindthename.com/name/claudia",
+      "https://www.behindthename.com/name/claudius"
+    ],
+    "daria": [
+      "https://www.behindthename.com/name/daria",
+      "https://www.behindthename.com/name/darius"
+    ],
+    "delia": [
+      "https://www.behindthename.com/name/delia-1"
+    ],
+    "fiona": [
+      "https://www.behindthename.com/name/fiona",
+      "https://www.behindthename.com/name/fionn"
+    ],
+    "irene": [
+      "https://www.behindthename.com/name/irene"
+    ],
+    "lydia": [
+      "https://www.behindthename.com/name/lydia"
+    ],
+    "noemi": [
+      "https://www.behindthename.com/name/noemi",
+      "https://www.behindthename.com/name/naomi-1"
+    ],
+    "odette": [
+      "https://www.behindthename.com/name/odette",
+      "https://www.behindthename.com/name/oda",
+      "https://www.behindthename.com/name/otto"
+    ],
+    "paloma": [
+      "https://www.behindthename.com/name/paloma"
+    ],
+    "ruth": [
+      "https://www.behindthename.com/name/ruth-1"
+    ],
+    "serena": [
+      "https://www.behindthename.com/name/serena"
+    ],
+    "abel": [
+      "https://www.behindthename.com/name/abel"
+    ],
+    "alfred": [
+      "https://www.behindthename.com/name/alfred"
+    ],
+    "bastian": [
+      "https://www.behindthename.com/name/bastian",
+      "https://www.behindthename.com/name/sebastian"
+    ],
+    "caleb": [
+      "https://www.behindthename.com/name/caleb"
+    ],
+    "caspar": [
+      "https://www.behindthename.com/name/caspar",
+      "https://www.behindthename.com/name/jasper"
+    ],
+    "cyrus": [
+      "https://www.behindthename.com/name/cyrus"
+    ],
+    "dorian": [
+      "https://www.behindthename.com/name/dorian"
+    ],
+    "emilio": [
+      "https://www.behindthename.com/name/emilio",
+      "https://www.behindthename.com/name/aemilius"
+    ],
+    "hector": [
+      "https://www.behindthename.com/name/hector"
+    ],
+    "leonard": [
+      "https://www.behindthename.com/name/leonard"
+    ],
+    "lucian": [
+      "https://www.behindthename.com/name/lucian",
+      "https://www.behindthename.com/name/lucianus"
+    ],
+    "matteo": [
+      "https://www.behindthename.com/name/matteo",
+      "https://www.behindthename.com/name/matthew"
+    ],
+    "nikolai": [
+      "https://www.behindthename.com/name/nikolai",
+      "https://www.behindthename.com/name/nikolay"
+    ],
+    "otto": [
+      "https://www.behindthename.com/name/otto"
+    ],
+    "silas": [
+      "https://www.behindthename.com/name/silas"
+    ],
+    "victor": [
+      "https://www.behindthename.com/name/victor"
+    ],
+    "vincent": [
+      "https://www.behindthename.com/name/vincent"
+    ],
+    "ainsley": [
+      "https://www.behindthename.com/name/ainsley"
+    ],
+    "hollis": [
+      "https://www.behindthename.com/name/hollis"
+    ],
+    "indigo": [
+      "https://www.behindthename.com/name/indigo"
+    ],
+    "lennox": [
+      "https://www.behindthename.com/name/lennox"
+    ],
+    "noel": [
+      "https://www.behindthename.com/name/noel",
+      "https://www.behindthename.com/name/noe12l"
+    ],
+    "rio": [
+      "https://www.behindthename.com/name/rio-1"
+    ],
+    "toni": [
+      "https://www.behindthename.com/name/toni-1",
+      "https://www.behindthename.com/name/toni-2"
+    ],
+    "mischa": [
+      "https://www.behindthename.com/name/mischa",
+      "https://www.behindthename.com/name/misha",
+      "https://www.behindthename.com/name/mikhail"
+    ],
+    "harley": [
+      "https://www.behindthename.com/name/harley"
+    ],
+    "kelsey": [
+      "https://www.behindthename.com/name/kelsey"
+    ],
+    "emerson": [
+      "https://www.behindthename.com/name/emerson",
+      "https://www.behindthename.com/name/emery"
+    ],
+    "ellery": [
+      "https://www.behindthename.com/name/ellery",
+      "https://www.behindthename.com/name/hilary"
+    ],
+    "dara": [
+      "https://www.behindthename.com/name/dara-2"
+    ],
+    "val": [
+      "https://www.behindthename.com/name/val"
+    ],
+    "devon": [
+      "https://www.behindthename.com/name/devon",
+      "https://www.behindthename.com/name/devin"
+    ],
+    "darcy": [
+      "https://www.behindthename.com/name/darcy"
+    ],
+    "vesna": ["https://www.behindthename.com/name/vesna"],
+    "mireille": ["https://www.behindthename.com/name/mireille"],
+    "eudora": ["https://www.behindthename.com/name/eudora"],
+    "layla": ["https://www.behindthename.com/name/layla"],
+    "sayuri": ["https://www.behindthename.com/name/sayuri"],
+    "svetlana": ["https://www.behindthename.com/name/svetlana"],
+    "mizuki": ["https://www.behindthename.com/name/mizuki"],
+    "rosalind": ["https://www.behindthename.com/name/rosalind"],
+    "milena": ["https://www.behindthename.com/name/milena"],
+    "sigrun": ["https://www.behindthename.com/name/sigrun"],
+    "marisol": ["https://www.behindthename.com/name/marisol"],
+    "eglantine": ["https://www.behindthename.com/name/eglantine"],
+    "ottilie": ["https://www.behindthename.com/name/ottilie"],
+    "mirella": ["https://www.behindthename.com/name/mirella"],
+    "cressida": ["https://www.behindthename.com/name/cressida"],
+    "aki": ["https://www.behindthename.com/name/aki-2"],
+    "hana": ["https://www.behindthename.com/name/hana-3"],
+    "wolfgang": ["https://www.behindthename.com/name/wolfgang"],
+    "ansgar": ["https://www.behindthename.com/name/ansgar"],
+    "leopold": ["https://www.behindthename.com/name/leopold"],
+    "olaf": ["https://www.behindthename.com/name/olaf"],
+    "gunnar": ["https://www.behindthename.com/name/gunnar"],
+    "stanislav": ["https://www.behindthename.com/name/stanislav"],
+    "hiroshi": ["https://www.behindthename.com/name/hiroshi"],
+    "bogdan": ["https://www.behindthename.com/name/bogdan"],
+    "enda": ["https://www.behindthename.com/name/enda"],
+    "darius": ["https://www.behindthename.com/name/darius"],
+    "luis": ["https://www.behindthename.com/name/luis"],
+    "joaquim": ["https://www.behindthename.com/name/joaquim"],
+    "basil": ["https://www.behindthename.com/name/basil-1"],
+    "radu": ["https://www.behindthename.com/name/radu"],
+    "keane": ["https://www.behindthename.com/name/keane"],
+    "kaoru": ["https://www.behindthename.com/name/kaoru"],
+    "hikari": ["https://www.behindthename.com/name/hikari"],
+    "nozomi": ["https://www.behindthename.com/name/nozomi"],
+    "hinata": ["https://www.behindthename.com/name/hinata"],
+    "ashley": ["https://www.behindthename.com/name/ashley"],
+    "whitney": ["https://www.behindthename.com/name/whitney"],
+    "shirley": ["https://www.behindthename.com/name/shirley"],
+    "marley": ["https://www.behindthename.com/name/marley"],
+    "tracy": ["https://www.behindthename.com/name/tracy"],
+    "sunny": ["https://www.behindthename.com/name/sunny"],
+    "sky": ["https://www.behindthename.com/name/sky"],
+    "lynn": ["https://www.behindthename.com/name/lynn"],
+    "marlowe": ["https://www.behindthename.com/name/marlowe"],
+    "chiaki": ["https://www.behindthename.com/name/chiaki"],
+    "hiromi": ["https://www.behindthename.com/name/hiromi"],
+    "alva": ["https://www.behindthename.com/name/alva-1", "https://www.behindthename.com/name/alva-2"],
+    "merritt": ["https://www.behindthename.com/name/merritt"],
+    "linden": ["https://www.behindthename.com/name/linden"],
+    "eleanor": ["https://www.behindthename.com/name/eleanor"],
+    "cordelia": ["https://www.behindthename.com/name/cordelia"],
+    "imogen": ["https://www.behindthename.com/name/imogen"],
+    "juliet": ["https://www.behindthename.com/name/juliet"],
+    "tabitha": ["https://www.behindthename.com/name/tabitha"],
+    "winifred": ["https://www.behindthename.com/name/winifred"],
+    "bronwen": ["https://www.behindthename.com/name/bronwen"],
+    "catriona": ["https://www.behindthename.com/name/catriona"],
+    "deirdre": ["https://www.behindthename.com/name/deirdre"],
+    "eilidh": ["https://www.behindthename.com/name/eilidh"],
+    "fenella": ["https://www.behindthename.com/name/fenella"],
+    "isolde": ["https://www.behindthename.com/name/isolde"],
+    "maeve": ["https://www.behindthename.com/name/maeve"],
+    "nuala": ["https://www.behindthename.com/name/nuala"],
+    "saoirse": ["https://www.behindthename.com/name/saoirse"],
+    "tamsin": ["https://www.behindthename.com/name/tamsin"],
+    "harriet": ["https://www.behindthename.com/name/harriet"],
+    "octavia": ["https://www.behindthename.com/name/octavia"],
+    "lavinia": ["https://www.behindthename.com/name/lavinia"],
+    "philippa": ["https://www.behindthename.com/name/philippa"],
+    "rosamund": ["https://www.behindthename.com/name/rosamund"],
+    "gwendolyn": ["https://www.behindthename.com/name/gwendolyn"],
+    "henrietta": ["https://www.behindthename.com/name/henrietta"],
+    "edmund": ["https://www.behindthename.com/name/edmund"],
+    "gideon": ["https://www.behindthename.com/name/gideon"],
+    "jasper": ["https://www.behindthename.com/name/jasper"],
+    "ambrose": ["https://www.behindthename.com/name/ambrose"],
+    "barnaby": ["https://www.behindthename.com/name/barnaby"],
+    "cormac": ["https://www.behindthename.com/name/cormac"],
+    "declan": ["https://www.behindthename.com/name/declan"],
+    "ewan": ["https://www.behindthename.com/name/ewan"],
+    "fergus": ["https://www.behindthename.com/name/fergus"],
+    "gareth": ["https://www.behindthename.com/name/gareth"],
+    "hamish": ["https://www.behindthename.com/name/hamish"],
+    "ivor": ["https://www.behindthename.com/name/ivor"],
+    "lachlan": ["https://www.behindthename.com/name/lachlan"],
+    "malcolm": ["https://www.behindthename.com/name/malcolm"],
+    "nigel": ["https://www.behindthename.com/name/nigel"],
+    "orson": ["https://www.behindthename.com/name/orson"],
+    "percival": ["https://www.behindthename.com/name/percival"],
+    "rufus": ["https://www.behindthename.com/name/rufus"],
+    "sebastian": ["https://www.behindthename.com/name/sebastian"],
+    "ulysses": ["https://www.behindthename.com/name/ulysses"],
+    "walter": ["https://www.behindthename.com/name/walter"],
+    "zachary": ["https://www.behindthename.com/name/zachary"],
+    "niall": ["https://www.behindthename.com/name/niall"],
+    "brendan": ["https://www.behindthename.com/name/brendan"],
+    "donovan": ["https://www.behindthename.com/name/donovan"],
+    "griffin": ["https://www.behindthename.com/name/griffin"],
+    "hugh": ["https://www.behindthename.com/name/hugh"],
+    "torsten": ["https://www.behindthename.com/name/torsten"],
+    "saga": ["https://www.behindthename.com/name/saga"],
+    "signe": ["https://www.behindthename.com/name/signe"],
+    "tove": ["https://www.behindthename.com/name/tove"],
+    "henrik": ["https://www.behindthename.com/name/henrik"],
+    "matti": ["https://www.behindthename.com/name/matti"],
+    "aino": ["https://www.behindthename.com/name/aino"],
+    "tuomas": ["https://www.behindthename.com/name/tuomas"],
+    "lauri": ["https://www.behindthename.com/name/lauri"],
+    "elsa": ["https://www.behindthename.com/name/elsa"],
+    "oskar": ["https://www.behindthename.com/name/oskar"],
+    "wojciech": ["https://www.behindthename.com/name/wojciech"],
+    "jakub": ["https://www.behindthename.com/name/jakub"],
+    "katarzyna": ["https://www.behindthename.com/name/katarzyna"],
+    "agnieszka": ["https://www.behindthename.com/name/agnieszka"],
+    "ivan": ["https://www.behindthename.com/name/ivan"],
+    "olga": ["https://www.behindthename.com/name/olga"],
+    "tamara": ["https://www.behindthename.com/name/tamara"],
+    "pavel": ["https://www.behindthename.com/name/pavel"],
+    "ilya": ["https://www.behindthename.com/name/ilya"],
+    "ludmila": ["https://www.behindthename.com/name/ludmila"],
+    "galina": ["https://www.behindthename.com/name/galina"],
+    "tiago": ["https://www.behindthename.com/name/tiago"],
+    "beatriz": ["https://www.behindthename.com/name/beatriz"],
+    "catarina": ["https://www.behindthename.com/name/catarina"],
+    "filipe": ["https://www.behindthename.com/name/filipe"],
+    "fernando": ["https://www.behindthename.com/name/fernando"],
+    "duarte": ["https://www.behindthename.com/name/duarte"],
+    "consuelo": ["https://www.behindthename.com/name/consuelo"],
+    "elvira": ["https://www.behindthename.com/name/elvira"],
+    "ignacio": ["https://www.behindthename.com/name/ignacio"],
+    "ainhoa": ["https://www.behindthename.com/name/ainhoa"],
+    "xabier": ["https://www.behindthename.com/name/xabier"],
+    "aoife": ["https://www.behindthename.com/name/aoife"],
+    "fionn": ["https://www.behindthename.com/name/fionn"],
+    "tadhg": ["https://www.behindthename.com/name/tadhg"],
+    "sorcha": ["https://www.behindthename.com/name/sorcha"],
+    "angus": ["https://www.behindthename.com/name/angus"],
+    "duncan": ["https://www.behindthename.com/name/duncan"],
+    "ailsa": ["https://www.behindthename.com/name/ailsa"],
+    "branwen": ["https://www.behindthename.com/name/branwen"],
+    "carys": ["https://www.behindthename.com/name/carys"],
+    "dafydd": ["https://www.behindthename.com/name/dafydd"],
+    "emrys": ["https://www.behindthename.com/name/emrys"],
+    "gwen": ["https://www.behindthename.com/name/gwen"],
+    "gwyneth": ["https://www.behindthename.com/name/gwyneth"],
+    "megan": ["https://www.behindthename.com/name/megan"],
+    "rhiannon": ["https://www.behindthename.com/name/rhiannon"],
+    "anwen": ["https://www.behindthename.com/name/anwen"],
+    "gethin": ["https://www.behindthename.com/name/gethin"],
+    "aurelia": ["https://www.behindthename.com/name/aurelia"],
+    "sabine": ["https://www.behindthename.com/name/sabine"],
+    "rosalie": ["https://www.behindthename.com/name/rosalie"],
+    "elin": ["https://www.behindthename.com/name/elin"],
+    "tilda": ["https://www.behindthename.com/name/tilda"],
+    "ingeborg": ["https://www.behindthename.com/name/ingeborg"],
+    "cecilia": ["https://www.behindthename.com/name/cecilia"],
+    "dorothea": ["https://www.behindthename.com/name/dorothea"],
+    "flora": ["https://www.behindthename.com/name/flora"],
+    "anselm": ["https://www.behindthename.com/name/anselm"],
+    "konrad": ["https://www.behindthename.com/name/konrad"],
+    "sven": ["https://www.behindthename.com/name/sven"],
+    "ilmari": ["https://www.behindthename.com/name/ilmari"],
+    "rodrigo": ["https://www.behindthename.com/name/rodrigo"],
+    "cesare": ["https://www.behindthename.com/name/cesare"],
+    "rhodri": ["https://www.behindthename.com/name/rhodri"],
+    "ulrike": ["https://www.behindthename.com/name/ulrike"],
+    "lucille": ["https://www.behindthename.com/name/lucille"],
+    "mabel": ["https://www.behindthename.com/name/mabel"],
+    "katja": ["https://www.behindthename.com/name/katja"],
+    "noelle": ["https://www.behindthename.com/name/noelle"],
+    "gwenllian": ["https://www.behindthename.com/name/gwenllian"],
+    "ione": ["https://www.behindthename.com/name/ione"],
+    "fleur": ["https://www.behindthename.com/name/fleur"],
+    "mairead": ["https://www.behindthename.com/name/mairead"],
+    "zofia": ["https://www.behindthename.com/name/zofia"],
+    "solveig": ["https://www.behindthename.com/name/solveig"],
+    "ilse": ["https://www.behindthename.com/name/ilse"],
+    "ursula": ["https://www.behindthename.com/name/ursula"],
+    "maren": ["https://www.behindthename.com/name/maren"],
+    "brigitte": ["https://www.behindthename.com/name/brigitte"],
+    "marius": ["https://www.behindthename.com/name/marius"],
+    "bruno": ["https://www.behindthename.com/name/bruno"],
+    "cillian": ["https://www.behindthename.com/name/cillian"],
+    "owain": ["https://www.behindthename.com/name/owain"],
+    "hendrik": ["https://www.behindthename.com/name/hendrik"],
+    "lennart": ["https://www.behindthename.com/name/lennart"],
+    "roland": ["https://www.behindthename.com/name/roland"],
+    "matthias": ["https://www.behindthename.com/name/matthias"],
+    "salvatore": ["https://www.behindthename.com/name/salvatore"],
+    "giorgio": ["https://www.behindthename.com/name/giorgio"],
+    "eero": ["https://www.behindthename.com/name/eero"],
+    "mikael": ["https://www.behindthename.com/name/mikael"],
+    "edith": ["https://www.behindthename.com/name/edith"],
+    "ragnhild": ["https://www.behindthename.com/name/ragnhild"],
+    "aleksandra": ["https://www.behindthename.com/name/aleksandra"],
+    "sanna": ["https://www.behindthename.com/name/sanna"],
+    "dorota": ["https://www.behindthename.com/name/dorota"],
+    "casimir": ["https://www.behindthename.com/name/casimir"],
+    "ottilia": ["https://www.behindthename.com/name/ottilia"],
+    "albert": ["https://www.behindthename.com/name/albert"],
+    "amos": ["https://www.behindthename.com/name/amos"],
+    "bernard": ["https://www.behindthename.com/name/bernard"],
+    "cecil": ["https://www.behindthename.com/name/cecil"],
+    "clifford": ["https://www.behindthename.com/name/clifford"],
+    "dorothy": ["https://www.behindthename.com/name/dorothy"],
+    "edgar": ["https://www.behindthename.com/name/edgar"],
+    "edwin": ["https://www.behindthename.com/name/edwin"],
+    "eliza": ["https://www.behindthename.com/name/eliza"],
+    "emmett": ["https://www.behindthename.com/name/emmett"],
+    "enzo": ["https://www.behindthename.com/name/enzo"],
+    "ernest": ["https://www.behindthename.com/name/ernest"],
+    "felicity": ["https://www.behindthename.com/name/felicity"],
+    "gerald": ["https://www.behindthename.com/name/gerald"],
+    "gilbert": ["https://www.behindthename.com/name/gilbert"],
+    "gloria": ["https://www.behindthename.com/name/gloria"],
+    "hannah": ["https://www.behindthename.com/name/hannah"],
+    "harold": ["https://www.behindthename.com/name/harold"],
+    "helena": ["https://www.behindthename.com/name/helena"],
+    "herbert": ["https://www.behindthename.com/name/herbert"],
+    "homer": ["https://www.behindthename.com/name/homer"],
+    "irving": ["https://www.behindthename.com/name/irving"],
+    "jane": ["https://www.behindthename.com/name/jane"],
+    "jasmine": ["https://www.behindthename.com/name/jasmine"],
+    "judith": ["https://www.behindthename.com/name/judith"],
+    "june": ["https://www.behindthename.com/name/june"],
+    "kate": ["https://www.behindthename.com/name/kate"],
+    "keith": ["https://www.behindthename.com/name/keith"],
+    "laura": ["https://www.behindthename.com/name/laura"],
+    "leah": ["https://www.behindthename.com/name/leah"],
+    "leona": ["https://www.behindthename.com/name/leona"],
+    "lillian": ["https://www.behindthename.com/name/lillian"],
+    "lionel": ["https://www.behindthename.com/name/lionel"],
+    "louisa": ["https://www.behindthename.com/name/louisa"],
+    "lucy": ["https://www.behindthename.com/name/lucy"],
+    "margaret": ["https://www.behindthename.com/name/margaret"],
+    "martha": ["https://www.behindthename.com/name/martha"],
+    "martin": ["https://www.behindthename.com/name/martin"],
+    "mary": ["https://www.behindthename.com/name/mary"],
+    "evelyn": ["https://www.behindthename.com/name/evelyn"],
+    "maurice": ["https://www.behindthename.com/name/maurice"],
+    "melissa": ["https://www.behindthename.com/name/melissa"],
+    "norman": ["https://www.behindthename.com/name/norman"],
+    "olive": ["https://www.behindthename.com/name/olive"],
+    "patrick": ["https://www.behindthename.com/name/patrick"],
+    "penny": ["https://www.behindthename.com/name/penny"],
+    "rebecca": ["https://www.behindthename.com/name/rebecca"],
+    "reuben": ["https://www.behindthename.com/name/reuben"],
+    "roger": ["https://www.behindthename.com/name/roger"],
+    "ronald": ["https://www.behindthename.com/name/ronald"],
+    "ottoline": ["https://www.behindthename.com/name/ottoline"],
+    "anneliese": ["https://www.behindthename.com/name/anneliese"],
+    "bertha": ["https://www.behindthename.com/name/bertha"],
+    "bettina": ["https://www.behindthename.com/name/bettina"],
+    "cosima": ["https://www.behindthename.com/name/cosima"],
+    "dagmar": ["https://www.behindthename.com/name/dagmar"],
+    "eustace": ["https://www.behindthename.com/name/eustace"],
+    "ferdinand": ["https://www.behindthename.com/name/ferdinand"],
+    "gisele": ["https://www.behindthename.com/name/gisele"],
+    "gregor": ["https://www.behindthename.com/name/gregor"],
+    "gustav": ["https://www.behindthename.com/name/gustav"],
+    "heidi": ["https://www.behindthename.com/name/heidi"],
+    "helmut": ["https://www.behindthename.com/name/helmut"],
+    "ingmar": ["https://www.behindthename.com/name/ingmar"],
+    "jorge": ["https://www.behindthename.com/name/jorge"],
+    "kasper": ["https://www.behindthename.com/name/kasper"],
+    "leopoldine": ["https://www.behindthename.com/name/leopoldine"],
+    "lothar": ["https://www.behindthename.com/name/lothar"],
+    "marcel": ["https://www.behindthename.com/name/marcel"],
+    "nils": ["https://www.behindthename.com/name/nils"],
+    "ottokar": ["https://www.behindthename.com/name/ottokar"],
+    "pascal": ["https://www.behindthename.com/name/pascal"],
+    "rolf": ["https://www.behindthename.com/name/rolf"],
+    "rupert": ["https://www.behindthename.com/name/rupert"],
+    "sigmund": ["https://www.behindthename.com/name/sigmund"],
+    "sybil": ["https://www.behindthename.com/name/sybil"],
+    "thorsten": ["https://www.behindthename.com/name/thorsten"],
+    "ulf": ["https://www.behindthename.com/name/ulf"],
+    "viggo": ["https://www.behindthename.com/name/viggo"],
+    "wilhelmina": ["https://www.behindthename.com/name/wilhelmina"],
+    "yvonne": ["https://www.behindthename.com/name/yvonne"],
+    "anselma": ["https://www.behindthename.com/name/anselma"],
+    "bodil": ["https://www.behindthename.com/name/bodil"],
+    "dieter": ["https://www.behindthename.com/name/dieter"],
+    "fritz": ["https://www.behindthename.com/name/fritz"],
+    "hedwig": ["https://www.behindthename.com/name/hedwig"],
+    "kaspar": ["https://www.behindthename.com/name/kaspar"],
+    "lilja": ["https://www.behindthename.com/name/lilja"],
+    "mattias": ["https://www.behindthename.com/name/mattias"],
+    "oda": ["https://www.behindthename.com/name/oda"],
+    "petra": ["https://www.behindthename.com/name/petra"],
+    "rune": ["https://www.behindthename.com/name/rune"],
+    "siv": ["https://www.behindthename.com/name/siv"],
+    "tilly": ["https://www.behindthename.com/name/tilly"],
+    "vilma": ["https://www.behindthename.com/name/vilma"],
+    "wanda": ["https://www.behindthename.com/name/wanda"],
+    "aksel": ["https://www.behindthename.com/name/aksel"],
+    "karin": ["https://www.behindthename.com/name/karin"],
+    "mette": ["https://www.behindthename.com/name/mette"],
+    "sigurd": ["https://www.behindthename.com/name/sigurd"],
+    "leander": ["https://www.behindthename.com/name/leander"],
+    "lysander": ["https://www.behindthename.com/name/lysander"],
+    "xanthe": ["https://www.behindthename.com/name/xanthe"],
+    "pelagia": ["https://www.behindthename.com/name/pelagia"],
+    "rhea": ["https://www.behindthename.com/name/rhea"],
+    "ansel": ["https://www.behindthename.com/name/ansel"],
+    "bram": ["https://www.behindthename.com/name/bram"],
+    "hallie": ["https://www.behindthename.com/name/hallie"],
+    "farah": ["https://www.behindthename.com/name/farah"],
+    "zora": ["https://www.behindthename.com/name/zora"],
+    "tegan": ["https://www.behindthename.com/name/tegan"],
+    "bronagh": ["https://www.behindthename.com/name/bronagh"],
+    "cathal": ["https://www.behindthename.com/name/cathal"],
+    "brigid": ["https://www.behindthename.com/name/brigid"],
+    "fintan": ["https://www.behindthename.com/name/fintan"],
+    "gwilym": ["https://www.behindthename.com/name/gwilym"],
+    "heledd": ["https://www.behindthename.com/name/heledd"],
+    "iolo": ["https://www.behindthename.com/name/iolo"],
+    "nerys": ["https://www.behindthename.com/name/nerys"],
+    "carwyn": ["https://www.behindthename.com/name/carwyn"],
+    "glenys": ["https://www.behindthename.com/name/glenys"],
+    "dermot": ["https://www.behindthename.com/name/dermot"],
+    "eamon": ["https://www.behindthename.com/name/eamon"],
+    "kieran": ["https://www.behindthename.com/name/kieran"],
+    "dagny": ["https://www.behindthename.com/name/dagny"],
+    "vidar": ["https://www.behindthename.com/name/vidar"],
+    "stellan": ["https://www.behindthename.com/name/stellan"],
+    "bertil": ["https://www.behindthename.com/name/bertil"],
+    "hedda": ["https://www.behindthename.com/name/hedda"],
+    "nolan": ["https://www.behindthename.com/name/nolan"],
+    "odile": ["https://www.behindthename.com/name/odile"],
+    "quincy": ["https://www.behindthename.com/name/quincy"],
+    "soraya": ["https://www.behindthename.com/name/soraya"],
+    "thaddeus": ["https://www.behindthename.com/name/thaddeus"],
+    "ulla": ["https://www.behindthename.com/name/ulla"],
+    "wilma": ["https://www.behindthename.com/name/wilma"],
+    "cornelia": ["https://www.behindthename.com/name/cornelia"],
+    "fridolin": ["https://www.behindthename.com/name/fridolin"],
+    "inga": ["https://www.behindthename.com/name/inga"],
+    "jelena": ["https://www.behindthename.com/name/jelena"],
+    "katrin": ["https://www.behindthename.com/name/katrin"],
+    "lidia": ["https://www.behindthename.com/name/lidia"],
+    "mirko": ["https://www.behindthename.com/name/mirko"],
+    "nadine": ["https://www.behindthename.com/name/nadine"],
+    "tadeusz": ["https://www.behindthename.com/name/tadeusz"],
+    "ulrich": ["https://www.behindthename.com/name/ulrich"],
+    "kasimir": ["https://www.behindthename.com/name/kasimir"],
+    "leila": ["https://www.behindthename.com/name/leila"],
+    "gisella": ["https://www.behindthename.com/name/gisella"],
+    "viktor": ["https://www.behindthename.com/name/viktor"],
+    "anselmo": ["https://www.behindthename.com/name/anselmo"],
+    "fabrizio": ["https://www.behindthename.com/name/fabrizio"],
+    "giovanni": ["https://www.behindthename.com/name/giovanni"],
+    "leopoldo": ["https://www.behindthename.com/name/leopoldo"],
+    "matilda": ["https://www.behindthename.com/name/matilda"],
+    "valeria": ["https://www.behindthename.com/name/valeria"],
+    "arvid": ["https://www.behindthename.com/name/arvid"],
+    "bjarne": ["https://www.behindthename.com/name/bjarne"],
+    "freja": ["https://www.behindthename.com/name/freja"],
+    "gudrun": ["https://www.behindthename.com/name/gudrun"],
+    "linus": ["https://www.behindthename.com/name/linus"],
+    "pieter": ["https://www.behindthename.com/name/pieter"],
+    "rafaela": ["https://www.behindthename.com/name/rafaela"],
+    "wilhelm": ["https://www.behindthename.com/name/wilhelm"],
+    "yannick": ["https://www.behindthename.com/name/yannick"],
+    "isidore": ["https://www.behindthename.com/name/isidore"],
+    "lucius": ["https://www.behindthename.com/name/lucius"],
+    "nikolaus": ["https://www.behindthename.com/name/nikolaus"],
+    "hilario": ["https://www.behindthename.com/name/hilario"],
+    "tomas": ["https://www.behindthename.com/name/tomas"],
+    "faustina": ["https://www.behindthename.com/name/faustina"],
+    "kristian": ["https://www.behindthename.com/name/kristian"],
+    "marek": ["https://www.behindthename.com/name/marek"],
+    "carolina": ["https://www.behindthename.com/name/carolina"],
+    "agathe": ["https://www.behindthename.com/name/agathe"],
+    "cassian": ["https://www.behindthename.com/name/cassian"],
+    "paulina": ["https://www.behindthename.com/name/paulina"],
+    "emilia": ["https://www.behindthename.com/name/emilia"],
+    "magdalena": ["https://www.behindthename.com/name/magdalena"],
+    "sabrina": ["https://www.behindthename.com/name/sabrina"]
+  }
+}
